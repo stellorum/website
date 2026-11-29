@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Brand · Stellorum</title>
+  <meta name="description" content="The Stellorum mark, logos, app icons, colors and type, ready to download. For press, partners and anyone writing about Stellorum." />
+  <link rel="canonical" href="https://stellorum.com/brand/" />
+
+  <meta property="og:title" content="Stellorum brand and press kit" />
+  <meta property="og:site_name" content="Stellorum" />
+  <meta property="og:description" content="Logos, app icons, colors and type for Stellorum, ready to download." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://stellorum.com/brand/" />
+  <meta property="og:image" content="https://stellorum.com/brand/og.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" href="/brand/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/brand/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="/brand/apple-touch-icon.png" />
+  <meta name="theme-color" content="#111214" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Michroma&display=swap" />
+
+  <style>
+    /* Brand tokens from the Stellorum brand book (v1.0). Same as the home page. */
+    :root {
+      --graphite: #111214; --graphite-2: #2A2C31; --amber: #E39B4B; --amber-deep: #C47A2C;
+      --bone: #F5EFE6; --ash: #8C8F96; --line: rgba(245,239,230,.12);
+      --display: "Michroma", "Arial Black", sans-serif;
+      --font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      --mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+      --maxw: 1080px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; font-family: var(--font); color: var(--bone); background: var(--graphite); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+    a { color: inherit; text-decoration: none; }
+    .wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 24px; }
+    @media (max-width: 640px) { .wrap { padding: 0 16px; } }
+    .mark { width: 26px; height: auto; color: var(--bone); flex: none; }
+
+    header { position: sticky; top: 0; z-index: 10; backdrop-filter: blur(10px); background: rgba(17,18,20,.8); border-bottom: 1px solid var(--line); }
+    .nav { display: flex; align-items: center; justify-content: space-between; height: 64px; gap: 16px; }
+    .brand { display: flex; align-items: center; gap: 12px; font-family: var(--display); font-size: 15px; letter-spacing: .18em; }
+    .nav-links { display: flex; gap: 28px; color: var(--ash); font-size: 15px; }
+    .nav-links a:hover { color: var(--bone); }
+    @media (max-width: 720px) { .nav-links { display: none; } }
+
+    .btn { display: inline-flex; align-items: center; gap: 8px; padding: 11px 20px; border-radius: 999px; font-weight: 500; font-size: 15px; border: 1px solid transparent; transition: transform .12s ease, background .12s ease; }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary { background: var(--amber); color: var(--graphite); }
+    .btn-primary:hover { background: #eaa95e; }
+    .btn-ghost { border-color: var(--line); color: var(--bone); }
+    .btn-ghost:hover { border-color: var(--ash); }
+    .btn svg { width: 16px; height: 16px; }
+
+    .hero { position: relative; text-align: center; padding: 96px 0 64px; overflow: hidden; }
+    .hero .sky { position: absolute; inset: 0; pointer-events: none; opacity: .5; }
+    .hero .wrap { position: relative; }
+    .eyebrow { font-family: var(--display); font-size: 12px; letter-spacing: .24em; color: var(--ash); margin: 0 0 18px; }
+    .hero h1 { font-family: var(--display); font-weight: 400; font-size: clamp(28px, 5.4vw, 50px); line-height: 1.15; letter-spacing: .08em; text-transform: uppercase; margin: 0 0 24px; }
+    .hero p { font-size: clamp(17px, 2.3vw, 20px); color: rgba(245,239,230,.78); max-width: 620px; margin: 0 auto 36px; }
+    .cta { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+    .hero .fine { margin-top: 16px; font-size: 13px; color: var(--ash); }
+
+    .jump { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px 24px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 16px 0; font-size: 14px; color: var(--ash); }
+    .jump a:hover { color: var(--bone); }
+
+    section { padding: 72px 0 8px; scroll-margin-top: 64px; }
+    .section-head { margin-bottom: 32px; max-width: 680px; }
+    .section-head h2 { font-family: var(--display); font-weight: 400; font-size: clamp(18px, 3vw, 24px); letter-spacing: .16em; text-transform: uppercase; margin: 0 0 12px; }
+    .section-head p { color: rgba(245,239,230,.72); margin: 0; }
+
+    .grid { display: grid; gap: 20px; }
+    .grid-2 { grid-template-columns: repeat(2, 1fr); }
+    .grid-4 { grid-template-columns: repeat(4, 1fr); }
+    @media (max-width: 900px) { .grid-4 { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 560px) { .grid-2, .grid-4 { grid-template-columns: 1fr; } }
+
+    .tile { background: var(--graphite-2); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; }
+    .preview { display: grid; place-items: center; padding: 32px; min-height: 180px; }
+    .preview img { max-width: 100%; height: auto; display: block; }
+    .on-dark { background: #1b1c1f; }
+    .on-light { background: var(--bone); }
+    .on-black { background: #000; }
+    .on-photo { background: linear-gradient(135deg, #3a4a63, #6b4a3a); }
+    .square .preview { aspect-ratio: 1 / 1; min-height: 0; padding: 18%; background: radial-gradient(circle at 50% 45%, rgba(227,155,75,.14), transparent 62%), #1b1c1f; }
+    .square .preview img { width: 100%; border-radius: 22.5%; box-shadow: 0 24px 48px -16px rgba(0,0,0,.7); }
+    .square.small .preview { padding: 30%; }
+    .info { padding: 16px 18px 18px; border-top: 1px solid var(--line); display: flex; flex-direction: column; gap: 10px; flex: 1; }
+    .info h3 { font-size: 15px; font-weight: 600; margin: 0; }
+    .info p { font-size: 13px; color: var(--ash); margin: 0; }
+    .dl { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; }
+    .dl a { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 500; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--line); color: var(--bone); transition: border-color .12s ease, color .12s ease; }
+    .dl a:hover { border-color: var(--amber); color: var(--amber); }
+    .dl a svg { width: 13px; height: 13px; }
+
+    .swatches { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    @media (max-width: 760px) { .swatches { grid-template-columns: repeat(2, 1fr); } }
+    .swatch { border: 1px solid var(--line); border-radius: 16px; overflow: hidden; background: var(--graphite-2); text-align: left; padding: 0; color: inherit; font: inherit; cursor: pointer; }
+    .swatch .chip { height: 110px; border-bottom: 1px solid var(--line); }
+    .swatch .meta { padding: 14px 16px 16px; }
+    .swatch strong { display: block; font-size: 15px; font-weight: 600; }
+    .swatch code { font-family: var(--mono); font-size: 13px; color: var(--ash); }
+    .swatch span { display: block; font-size: 13px; color: var(--ash); margin-top: 4px; }
+    .swatch:hover code, .swatch:focus-visible code { color: var(--amber); }
+    .swatch.copied code { color: var(--amber); }
+
+    .type { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    @media (max-width: 760px) { .type { grid-template-columns: 1fr; } }
+    .type .tile { padding: 28px; }
+    .type .sample { font-size: 40px; line-height: 1.2; margin: 8px 0 16px; }
+    .type .michroma { font-family: var(--display); letter-spacing: .12em; text-transform: uppercase; font-size: 30px; }
+    .type p { color: rgba(245,239,230,.72); font-size: 15px; margin: 0 0 14px; }
+    .type .label { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--amber); }
+    .type a { color: var(--amber); font-size: 14px; }
+
+    .rules { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    @media (max-width: 760px) { .rules { grid-template-columns: 1fr; } }
+    .rules .tile { padding: 24px 26px; }
+    .rules h3 { font-size: 13px; letter-spacing: .14em; text-transform: uppercase; margin: 0 0 14px; font-weight: 600; }
+    .rules ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+    .rules li { display: grid; grid-template-columns: 18px 1fr; gap: 8px; color: rgba(245,239,230,.78); font-size: 15px; }
+    .rules li::before { content: ""; width: 7px; height: 7px; border-radius: 50%; margin-top: 9px; }
+    .rules .do h3 { color: var(--amber); }
+    .rules .do li::before { background: var(--amber); }
+    .rules .dont h3 { color: var(--ash); }
+    .rules .dont li::before { background: transparent; border: 1.5px solid var(--ash); }
+
+    .press { background: var(--bone); color: var(--graphite); margin-top: 72px; padding: 72px 0; }
+    .press .inner { display: grid; grid-template-columns: 1.4fr 1fr; gap: 48px; }
+    @media (max-width: 860px) { .press .inner { grid-template-columns: 1fr; gap: 32px; } }
+    .press h2 { font-family: var(--display); font-weight: 400; font-size: clamp(18px, 3vw, 24px); letter-spacing: .16em; text-transform: uppercase; margin: 0 0 16px; }
+    .press p { color: #3c3e44; margin: 0 0 14px; }
+    .press .boiler { border-left: 3px solid var(--amber-deep); padding-left: 18px; }
+    .press .contact p { color: #5E6068; }
+    .press .contact a { color: var(--graphite); font-weight: 600; border-bottom: 1px solid var(--amber-deep); }
+
+    footer { border-top: 1px solid var(--line); padding: 32px 0 40px; color: var(--ash); font-size: 14px; }
+    .foot { display: flex; justify-content: space-between; gap: 16px 32px; flex-wrap: wrap; align-items: center; }
+    .foot .brand { font-size: 13px; color: var(--bone); }
+    .foot .brand .mark { width: 20px; }
+    .foot nav { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+    .foot nav a:hover { color: var(--bone); }
+  </style>
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-dl" viewBox="0 0 16 16"><path d="M8 2v8m0 0 3.2-3.2M8 10 4.8 6.8M3 13h10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </svg>
+
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="/" aria-label="Stellorum home"><svg class="mark" viewBox="23.5 13 55.5 71.5" aria-hidden="true"><polyline points="70,22 32,40 68,60 30,78" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="70" cy="22" r="9" fill="var(--amber)"/><circle cx="32" cy="40" r="6.5" fill="currentColor"/><circle cx="68" cy="60" r="6.5" fill="currentColor"/><circle cx="30" cy="78" r="6.5" fill="currentColor"/></svg>STELLORUM</a>
+      <nav class="nav-links">
+        <a href="/flotilla/">Flotilla</a>
+        <a href="https://moonbud.ai/">Moonbud</a>
+        <a href="/astrotype/">Astrotype</a>
+        <a href="/#contact">Contact</a>
+      </nav>
+      <a class="btn btn-primary" href="/brand/kit/stellorum-brand-kit.zip" download>Download kit</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <svg class="sky" viewBox="0 0 1200 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <g fill="#F5EFE6">
+          <circle cx="80" cy="60" r="1.2"/><circle cx="210" cy="140" r="1"/><circle cx="330" cy="40" r="1.5"/><circle cx="160" cy="300" r="1"/><circle cx="420" cy="220" r="1.2"/>
+          <circle cx="560" cy="90" r="1"/><circle cx="700" cy="30" r="1.4"/><circle cx="820" cy="170" r="1"/><circle cx="940" cy="70" r="1.3"/><circle cx="1080" cy="140" r="1"/>
+          <circle cx="1140" cy="320" r="1.2"/><circle cx="1000" cy="420" r="1"/><circle cx="860" cy="360" r="1.1"/><circle cx="260" cy="430" r="1.3"/><circle cx="60" cy="400" r="1"/>
+        </g>
+      </svg>
+      <div class="wrap">
+        <p class="eyebrow">BRAND</p>
+        <h1>Brand &amp; press kit</h1>
+        <p>The Stellorum mark, logos, app icons, colors and type. Everything you need to write about us, link to us or feature our products, ready to download.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="/brand/kit/stellorum-brand-kit.zip" download><svg aria-hidden="true"><use href="#i-dl"/></svg>Download full kit</a>
+          <a class="btn btn-ghost" href="#guidelines">Usage guidelines</a>
+        </div>
+        <p class="fine">ZIP, 400 KB. Every logo in SVG and PNG, for light and dark backgrounds.</p>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <nav class="jump" aria-label="On this page">
+        <a href="#icons">App icons</a>
+        <a href="#mark">Mark</a>
+        <a href="#logos">Logos</a>
+        <a href="#wordmark">Wordmark</a>
+        <a href="#colors">Colors</a>
+        <a href="#type">Type</a>
+        <a href="#guidelines">Guidelines</a>
+        <a href="#press">Press</a>
+      </nav>
+    </div>
+
+    <section id="icons">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>App icons</h2>
+          <p>The mark in a square, for avatars, profile pictures, app listings and anywhere a logo needs to sit in a tile. Graphite is the default; use amber when it needs to stand out.</p>
+        </div>
+        <div class="grid grid-4">
+          <div class="tile square">
+            <div class="preview"><img src="/brand/kit/png/app-icon-1024.png" alt="Stellorum app icon, graphite" width="1024" height="1024" loading="lazy" /></div>
+            <div class="info"><h3>Graphite</h3><p>Square, 1024 × 1024</p>
+              <div class="dl"><a href="/brand/kit/svg/stellorum-app-icon.svg" download><svg aria-hidden="true"><use href="#i-dl"/></svg>SVG</a><a href="/brand/kit/png/app-icon-1024.png" download="stellorum-app-icon-1024.png"><svg aria-hidden="true"><use href="#i-dl"/></svg>PNG</a></div></div>
+          </div>
+          <div class="tile square">
+            <div class="preview"><img src="/brand/kit/png/app-icon-amber-1024.png" alt="Stellorum app icon, amber" width="1024" height="1024" loading="lazy" /></div>
+            <div class="info"><h3>Amber</h3><p>Square, 1024 × 1024</p>
+              <div class="dl"><a href="/brand/kit/svg/stellorum-app-icon-amber.svg" download><svg aria-hidden="true"><use href="#i-dl"/></svg>SVG</a><a href="/brand/kit/png/app-icon-amber-1024.png" download="stellorum-app-icon-amber-1024.png"><svg aria-hidden="true"><use href="#i-dl"/></svg>PNG</a></div></div>
+          </div>
+          <div class="tile square small">
+            <div class="preview"><img src="/brand/kit/png/apple-touch-icon-180.png" alt="Stellorum touch icon" width="180" height="180" loading="lazy" /></div>
+            <div class="info"><h3>Touch icon</h3><p>Square, 180 × 180</p>
+              <div class="dl"><a href="/brand/kit/png/apple-touch-icon-180.png" download="stellorum-apple-touch-icon-180.png"><svg aria-hidden="true"><use href="#i-dl"/></svg>PNG</a></div></div>
+          </div>
+          <div class="tile square small">
+            <div class="preview"><img src="/brand/kit/svg/favicon.svg" alt="Stellorum favicon" width="64" height="64" loading="lazy" /></div>
+            <div class="info"><h3>Favicon</h3><p>Rounded square, SVG and 32 × 32</p>
+              <div class="dl"><a href="/brand/kit/svg/favicon.svg" download="stellorum-favicon.svg"><svg aria-hidden="true"><use href="#i-dl"/></svg>SVG</a><a href="/brand/kit/png/favicon-32.png" download="stellorum-favicon-32.png"><svg aria-hidden="true"><use href="#i-dl"/></svg>PNG</a></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="mark">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Mark</h2>
+          <p>The Asterism: four stars joined in a single line, the lead star in amber. Use it on its own when the name already appears nearby or space is tight.</p>
+        </div>
+        <div class="grid grid-4">
+          <div class="tile">
+            <div class="preview on-dark"><img src="/brand/kit/svg/stellorum-mark-dark.svg" alt="Stellorum mark for dark backgrounds" width="80" height="102" loading="lazy" /></div>
+            <div class="info"><h3>For dark backgrounds</h3><p>Bone with amber</p>
+              <div class="dl"><a href="/brand/kit/svg/stellorum-mark-dark.svg" download><svg aria-hidden="true"><use href="#i-dl"/></svg>SVG</a><a href="/brand/kit/png/mark-dark-512.png" download="stellorum-mark-dark-512.png"><svg aria-hidden="true"><use href="#i-dl"/></svg>PNG</a></div></div>
+          </div>
+          <div class="tile">
+            <div class="preview on-light"><img src="/brand/kit/svg/stellorum-mark-light.svg" alt="Stellorum mark for light backgrounds" width="80" height="102" loading="lazy" /></div>
+            <div class="info"><h3>For light backgrounds</h3><p>Graphite with amber</p>
+              <div class="dl"><a href="/brand/kit/svg/stellorum-mark-light.svg" download><svg aria-hidden="true"><use href="#i-dl"/></svg>SVG</a><a href="/brand/kit/png/mark-light-512.png" download="stellorum-mark-light-512.png"><svg aria-hidden="true"><use href="#i-dl"/></svg>PNG</a></div></div>
+          </div>
+          <div class="tile">
+            <div class="preview on-light"><img src="/brand/kit/svg/stellorum-mark-black.svg" alt="Stellorum mark, one color black" width="80" height="102" loading="lazy" /></div>
+            <div class="info"><h3>One color, black</h3><p>For print and single-ink use</p>
+              <div class="dl"><a href="/brand/kit/svg/stellorum-mark-black.svg" download><svg aria-hidden="true"><use href="#i-dl"/></svg>SVG</a></div></div>
+          </div>
+          <div class="tile">
+            <div class="preview on-photo"><img src="/brand/kit/svg/stellorum-mark-white.svg" alt="Stellorum mark, one color white" width="80" height="102" loading="lazy" /></div>
+            <div class="info"><h3>One color, white</h3><p>For photos and colored fields</p>
+              <div class="dl"><a href="/brand/kit/svg/stellorum-mark-white.svg" download><svg aria-hidden="true"><use href="#i-dl"/></svg>SVG</a></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="logos">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Logos</h2>
+          <p>The mark and the wordmark together. Horizontal is the first choice. Use stacked when the space is closer to square.</p>
+        </div>
+        <div class="grid grid-2">
+          <div class="tile">
+            <div class="preview on-dark" style="min-height:200px"><img src="/brand/kit/svg/stellorum-logo-horizontal-dark.svg" alt="Stellorum horizontal logo for dark backgrounds" width="360" height="52" loading="lazy" /></div>
+            <div class="info"><h3>Horizontal, for dark backgrounds</h3><p>SVG, and PNG at 2000 px wide</p>
+              <div class="dl"><a href="/brand/kit/svg/stellorum-logo-horizontal-dark.svg" download><svg aria-hidden="true"><use href="#i-dl"/></svg>SVG</a><a href="/brand/kit/png/logo-horizontal-dark-2000.png" download="stellorum-logo-horizontal-dark-2000.png"><svg aria-hidden="true"><use href="#i-dl"/></svg>PNG</a></div></div>
+          </div>
+          <div class="tile">
+            <div class="preview on-light" style="min-height:200px"><img src="/brand/kit/svg/stellorum-logo-horizontal-light.svg" alt="Stellorum horizontal logo for light backgrounds" width="360" height="52" loading="lazy" /></div>
+            <div class="info"><h3>Horizontal, for light backgrounds</h3><p>SVG, and PNG at 2000 px wide</p>
+              <div class="dl"><a href="/brand/kit/svg/stellorum-logo-horizontal-light.svg" download><svg aria-hidden="true"><use href="#i-dl"/></svg>SVG</a><a href="/brand/kit/png/logo-horizontal-light-2000.png" download="stellorum-logo-horizontal-light-2000.png"><svg aria-hidden="true"><use href="#i-dl"/></svg>PNG</a></div></div>
+          </div>
+          <div class="tile">
+            <div class="preview on-dark" style="min-height:240px"><img src="/brand/kit/svg/stellorum-logo-stacked-dark.svg" alt="Stellorum stacked logo for dark backgrounds" width="300" height="122" loading="lazy" /></div>
+            <div class="info"><h3>Stacked, for dark backgrounds</h3><p>SVG, and PNG at 1200 px wide</p>
+              <div class="dl"><a href="/brand/kit/svg/stellorum-logo-stacked-dark.svg" download><svg aria-hidden="true"><use href="#i-dl"/></svg>SVG</a><a href="/brand/kit/png/logo-stacked-dark-1200.png" download="stellorum-logo-stacked-dark-1200.png"><svg aria-hidden="true"><use href="#i-dl"/></svg>PNG</a></div></div>
+          </div>
+          <div class="tile">
+            <div class="preview on-light" style="min-height:240px"><img src="/brand/kit/svg/stellorum-logo-stacked-light.svg" alt="Stellorum stacked logo for light backgrounds" width="300" height="122" loading="lazy" /></div>
+            <div class="info"><h3>Stacked, for light backgrounds</h3><p>SVG, and PNG at 1200 px wide</p>
+              <div class="dl"><a href="/brand/kit/svg/stellorum-logo-stacked-light.svg" download><svg aria-hidden="true"><use href="#i-dl"/></svg>SVG</a><a href="/brand/kit/png/logo-stacked-light-1200.png" download="stellorum-logo-stacked-light-1200.png"><svg aria-hidden="true"><use href="#i-dl"/></svg>PNG</a></div></div>
+          </div>
+          <div class="tile">
+            <div class="preview on-light" style="min-height:160px"><img src="/brand/kit/svg/stellorum-logo-horizontal-black.svg" alt="Stellorum horizontal logo, one color black" width="300" height="43" loading="lazy" /></div>
+            <div class="info"><h3>One color, black</h3><p>Horizontal and stacked</p>
+              <div class="dl"><a href="/brand/kit/svg/stellorum-logo-horizontal-black.svg" download><svg aria-hidden="true"><use href="#i-dl"/></svg>Horizontal SVG</a><a href="/brand/kit/svg/stellorum-logo-stacked-black.svg" download><svg aria-hidden="true"><use href="#i-dl"/></svg>Stacked SVG</a></div></div>
+          </div>
+          <div class="tile">
+            <div class="preview on-photo" style="min-height:160px"><img src="/brand/kit/svg/stellorum-logo-horizontal-white.svg" alt="Stellorum horizontal logo, one color white" width="300" height="43" loading="lazy" /></div>
+            <div class="info"><h3>One color, white</h3><p>Horizontal and stacked</p>
+              <div class="dl"><a href="/brand/kit/svg/stellorum-logo-horizontal-white.svg" download><svg aria-hidden="true"><use href="#i-dl"/></svg>Horizontal SVG</a><a href="/brand/kit/svg/stellorum-logo-stacked-white.svg" download><svg aria-hidden="true"><use href="#i-dl"/></svg>Stacked SVG</a></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="wordmark">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Wordmark</h2>
+          <p>STELLORUM set in Michroma with wide spacing, already outlined so no font is needed. Use it alone only where the mark appears elsewhere.</p>
+        </div>
+        <div class="grid grid-2">
+          <div class="tile">
+            <div class="preview on-dark" style="min-height:150px"><img src="/brand/kit/svg/stellorum-wordmark-dark.svg" alt="Stellorum wordmark for dark backgrounds" width="320" height="25" loading="lazy" /></div>
+            <div class="info"><h3>For dark backgrounds</h3><p>Bone, plus white</p>
+              <div class="dl"><a href="/brand/kit/svg/stellorum-wordmark-dark.svg" download><svg aria-hidden="true"><use href="#i-dl"/></svg>Bone SVG</a><a href="/brand/kit/svg/stellorum-wordmark-white.svg" download><svg aria-hidden="true"><use href="#i-dl"/></svg>White SVG</a></div></div>
+          </div>
+          <div class="tile">
+            <div class="preview on-light" style="min-height:150px"><img src="/brand/kit/svg/stellorum-wordmark-light.svg" alt="Stellorum wordmark for light backgrounds" width="320" height="25" loading="lazy" /></div>
+            <div class="info"><h3>For light backgrounds</h3><p>Graphite, plus black</p>
+              <div class="dl"><a href="/brand/kit/svg/stellorum-wordmark-light.svg" download><svg aria-hidden="true"><use href="#i-dl"/></svg>Graphite SVG</a><a href="/brand/kit/svg/stellorum-wordmark-black.svg" download><svg aria-hidden="true"><use href="#i-dl"/></svg>Black SVG</a></div></div>
+          </div>
+        </div>
+        <div class="grid" style="margin-top:20px">
+          <div class="tile">
+            <div class="preview on-dark" style="padding:24px"><img src="/brand/kit/png/social-card-1200x630.png" alt="Stellorum social card" width="1200" height="630" loading="lazy" style="width:min(100%,640px);border-radius:10px" /></div>
+            <div class="info"><h3>Social card</h3><p>1200 × 630, for link previews and announcements</p>
+              <div class="dl"><a href="/brand/kit/svg/stellorum-social-card.svg" download><svg aria-hidden="true"><use href="#i-dl"/></svg>SVG</a><a href="/brand/kit/png/social-card-1200x630.png" download="stellorum-social-card-1200x630.png"><svg aria-hidden="true"><use href="#i-dl"/></svg>PNG</a></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="colors">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Colors</h2>
+          <p>A dark, quiet palette with one warm signal. Graphite and bone carry almost everything; amber is for the lead star and the single most important action. Click a color to copy it.</p>
+        </div>
+        <div class="swatches">
+          <button class="swatch" data-hex="#111214"><div class="chip" style="background:#111214"></div><div class="meta"><strong>Graphite</strong><code>#111214</code><span>Main dark background, text on light</span></div></button>
+          <button class="swatch" data-hex="#2A2C31"><div class="chip" style="background:#2A2C31"></div><div class="meta"><strong>Graphite 2</strong><code>#2A2C31</code><span>Cards and panels on dark</span></div></button>
+          <button class="swatch" data-hex="#E39B4B"><div class="chip" style="background:#E39B4B"></div><div class="meta"><strong>Amber</strong><code>#E39B4B</code><span>Lead star, key action on dark</span></div></button>
+          <button class="swatch" data-hex="#C47A2C"><div class="chip" style="background:#C47A2C"></div><div class="meta"><strong>Amber Deep</strong><code>#C47A2C</code><span>Lead star and accents on light</span></div></button>
+          <button class="swatch" data-hex="#F5EFE6"><div class="chip" style="background:#F5EFE6"></div><div class="meta"><strong>Bone</strong><code>#F5EFE6</code><span>Main light background, text on dark</span></div></button>
+          <button class="swatch" data-hex="#8C8F96"><div class="chip" style="background:#8C8F96"></div><div class="meta"><strong>Ash</strong><code>#8C8F96</code><span>Secondary text, dividers</span></div></button>
+        </div>
+      </div>
+    </section>
+
+    <section id="type">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Type</h2>
+          <p>Two typefaces, both free from Google Fonts.</p>
+        </div>
+        <div class="type">
+          <div class="tile">
+            <span class="label">Display</span>
+            <div class="sample michroma">Michroma</div>
+            <p>For the logo, headlines and short uppercase labels. Set in capitals with generous letter spacing.</p>
+            <a href="https://fonts.google.com/specimen/Michroma">Get Michroma →</a>
+          </div>
+          <div class="tile">
+            <span class="label">Text</span>
+            <div class="sample">Inter</div>
+            <p>For everything else: body copy, interface text and long reading. Regular, Medium and Semibold.</p>
+            <a href="https://fonts.google.com/specimen/Inter">Get Inter →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="guidelines">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Guidelines</h2>
+          <p>Keep the mark clear and unaltered, and it will do its job.</p>
+        </div>
+        <div class="rules">
+          <div class="tile do">
+            <h3>Do</h3>
+            <ul>
+              <li>Use the files from this kit, as they are.</li>
+              <li>Pick the version made for your background: dark logos on dark, light logos on light.</li>
+              <li>Leave clear space around the logo at least the height of the lead star.</li>
+              <li>Write the name as Stellorum in sentences. All capitals belongs to the logo.</li>
+              <li>Use one-color black or white where full color won't print or read well.</li>
+            </ul>
+          </div>
+          <div class="tile dont">
+            <h3>Don't</h3>
+            <ul>
+              <li>Stretch, rotate, outline or add effects to the mark.</li>
+              <li>Recolor the stars or move amber off the lead star.</li>
+              <li>Retype the wordmark in another font or change its spacing.</li>
+              <li>Place the logo on busy images without enough contrast.</li>
+              <li>Combine the mark with other logos into a new lockup, or suggest a partnership that doesn't exist.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="press" class="press">
+      <div class="wrap inner">
+        <div>
+          <h2>About Stellorum</h2>
+          <div class="boiler">
+            <p>Stellorum builds native software for Mac and iPhone that puts capable AI to real work. Flotilla commands a fleet of coding agents working in parallel. Moonbud puts an agent on every task. Astrotype is a keyboard built for speed. Every product is private by design and built to last.</p>
+          </div>
+        </div>
+        <div class="contact">
+          <h2>Press</h2>
+          <p>For interviews, product details, screenshots or anything not in this kit, write to <a href="mailto:hello@stellorum.com">hello@stellorum.com</a>.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <a class="brand" href="/"><svg class="mark" viewBox="23.5 13 55.5 71.5" aria-hidden="true"><polyline points="70,22 32,40 68,60 30,78" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="70" cy="22" r="9" fill="var(--amber)"/><circle cx="32" cy="40" r="6.5" fill="currentColor"/><circle cx="68" cy="60" r="6.5" fill="currentColor"/><circle cx="30" cy="78" r="6.5" fill="currentColor"/></svg>STELLORUM</a>
+      <nav>
+        <a href="/flotilla/">Flotilla</a>
+        <a href="https://moonbud.ai/">Moonbud</a>
+        <a href="/astrotype/">Astrotype</a>
+        <a href="/brand/">Brand</a>
+        <a href="/terms/">Terms</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="/refunds/">Refunds</a>
+        <a href="mailto:hello@stellorum.com">Contact</a>
+      </nav>
+      <div style="width:100%;font-size:13px;">© <span id="year">2026</span> Tiny Penguin LLC</div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.querySelectorAll('.swatch').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const code = btn.querySelector('code'), hex = btn.dataset.hex;
+        const done = () => { code.textContent = 'Copied'; btn.classList.add('copied'); setTimeout(() => { code.textContent = hex; btn.classList.remove('copied'); }, 1200); };
+        if (navigator.clipboard) navigator.clipboard.writeText(hex).then(done, () => {});
+      });
+    });
+  </script>
+  <!-- Cloudflare Web Analytics: cookieless page-view counts, see /privacy/ -->
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "5aa902c4d59040669014a87fd06ae7e8"}'></script>
+</body>
+</html>
