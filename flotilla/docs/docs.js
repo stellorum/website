@@ -19,6 +19,7 @@ const sections = [
     ["scheduled", "Scheduled", "Agents that run on a schedule."],
     ["teamwork", "Agents that work together", "Agents that start helpers and message each other."],
     ["commander", "The commander", "One agent above all your projects that starts and coordinates the rest."],
+    ["contacts", "Working with other people", "Pair with someone so your agents can send theirs a request."],
     ["repo-settings", "Repo settings", "Set up each new worktree of a repo: commands, files and exclusions."],
   ]],
   ["Reference", [
