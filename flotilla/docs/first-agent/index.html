@@ -46,6 +46,10 @@
       </ol>
       <p>By default the agent starts on a new branch from the latest version of your main branch. Flotilla checks out its worktree, starts the agent in a pane, and hands it your task.</p>
 
+      <h2 id="model">Choose the model</h2>
+      <p>Until you say otherwise, each agent picks its own model, the same one it would use if you ran it yourself. To change that, open Settings › Agents and pick a model for Claude or Codex, or choose <b>Custom…</b> and type any model name the agent accepts.</p>
+      <p>A project can have its own: in Edit Project, pick a <b>Model</b> under <b>New agents</b>. Agents use the new model the next time they start.</p>
+
       <h2 id="watch">Watch it work</h2>
       <p>The agent's pane is a real terminal running Claude Code, Codex or Cursor, exactly as you'd run it yourself. Type into it to talk to the agent, answer its questions or give it more to do.</p>
       <p>Meanwhile, its row in the sidebar shows what it's up to: working, waiting on you, or done. You don't need to keep watching the pane; Flotilla tells you when the agent needs you.</p>
