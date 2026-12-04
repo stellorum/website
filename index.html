@@ -121,9 +121,9 @@
       background: radial-gradient(70% 60% at 50% 55%, rgba(var(--accent),.22), transparent 70%), rgba(10,11,13,.55);
       border: 1px solid rgba(245,239,230,.06); overflow: hidden; }
     .visual img, .visual video { position: relative; }
-    .visual-icon { aspect-ratio: 4 / 3; }
-    .visual-icon img { width: 46%; max-width: 220px; height: auto; filter: drop-shadow(0 0 40px rgba(var(--accent),.35)); animation: float 6s ease-in-out infinite; }
-    @keyframes float { 50% { transform: translateY(-10px); } }
+    .visual-app { place-items: start; min-height: 380px; }
+    .visual-app img { width: 150%; max-width: none; height: auto; margin: 44px 0 0 40px; border-radius: 12px; box-shadow: 0 0 0 1px rgba(245,239,230,.1), 0 30px 70px -10px rgba(0,0,0,.7), 0 0 80px -20px rgba(var(--accent),.5); transition: transform .5s cubic-bezier(.2,.7,.2,1); }
+    .featured:hover .visual-app img { transform: translate(-8px, -6px); }
     .visual-phone { align-items: end; padding-top: 36px; min-height: 420px; }
     .visual-phone img { width: min(270px, 66vw); height: auto; margin-bottom: -90px; border-radius: 38px 38px 0 0; border: 1px solid rgba(255,255,255,.16); box-shadow: 0 -10px 60px -10px rgba(var(--accent),.35); transition: transform .5s cubic-bezier(.2,.7,.2,1); }
     .featured:hover .visual-phone img { transform: translateY(-10px); }
@@ -131,14 +131,14 @@
     .visual-keys video { width: 100%; display: block; border-radius: 14px; box-shadow: 0 30px 60px -20px rgba(0,0,0,.8), 0 0 0 1px rgba(245,239,230,.08); }
     @media (max-width: 860px) {
       .visual { min-height: 0; }
-      .visual-icon { aspect-ratio: 16 / 10; }
+      .visual-app { min-height: 0; aspect-ratio: 4 / 3; }
+      .visual-app img { width: 170%; margin: 28px 0 0 24px; }
       .visual-phone { padding-top: 28px; max-height: 420px; }
       .visual-keys { padding: 14px; }
     }
     @media (prefers-reduced-motion: reduce) {
       .featured, .visual img, .btn { transition: none !important; }
-      .visual-icon img { animation: none; }
-      .featured:hover .visual-phone img, .btn:hover { transform: none; }
+      .featured:hover .visual-phone img, .featured:hover .visual-app img, .btn:hover { transform: none; }
     }
 
     .values { background: var(--bone); color: var(--graphite); }
@@ -203,7 +203,7 @@
             </div>
             <div class="fine">Free to use, with a 14-day Pro trial.</div>
           </div>
-          <div class="visual visual-icon"><img src="/flotilla/rocket.png" width="256" height="256" alt="" /></div>
+          <div class="visual visual-app"><img src="/flotilla/screens/window.webp" width="1600" height="977" alt="Flotilla running four coding agents side by side, with a sidebar showing which ones need you" loading="lazy" /></div>
         </div>
 
         <div class="featured moonbud flip">
