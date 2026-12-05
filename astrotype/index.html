@@ -184,7 +184,7 @@
     }
     .caret { display: inline-block; width: 2px; height: 20px; margin-left: 1px; vertical-align: -4px; background: #139fb5; animation: blink 1s steps(1) infinite; }
     @keyframes blink { 50% { opacity: 0; } }
-    .panel { position: relative; background: var(--bd); border-radius: 26px 26px 0 0; padding: 0 3px; transition: background .4s; }
+    .panel { position: relative; background: var(--bd); border-radius: 26px 26px 0 0; padding: 0 3px 8px; transition: background .4s; }
     .sky { position: absolute; inset: 0; border-radius: inherit; opacity: 0; transition: opacity .5s; pointer-events: none; }
     .sky.on { opacity: 1; }
     .sky.candy { background: radial-gradient(60% 50% at 20% 30%, rgba(255,111,134,.35), transparent), radial-gradient(50% 60% at 85% 70%, rgba(255,159,28,.28), transparent); }
@@ -230,7 +230,7 @@
     .k.hit { transition: none; }
     .strip { display: flex; justify-content: space-between; padding: 12px 22px 0; color: var(--sub); }
     .strip svg { width: 24px; height: 24px; }
-    .homebar { width: 120px; height: 5px; border-radius: 3px; margin: 8px auto 8px; background: var(--ink); opacity: .85; }
+    .homebar { width: 120px; height: 5px; border-radius: 3px; margin: 8px auto 0; background: var(--ink); opacity: .85; }
     .trails, .fx { position: absolute; inset: 0; pointer-events: none; overflow: visible; }
     .trails path { fill: none; stroke-linecap: round; stroke-linejoin: round; }
     .fx span { position: absolute; left: 0; top: 0; font-size: 18px; line-height: 1; will-change: transform, opacity; }
@@ -434,6 +434,15 @@
       </div>
     </section>
 
+    <section id="duo" class="duo" aria-labelledby="duo-title" style="padding-top:0">
+      <div class="wrap">
+        <div class="head">
+          <h2 id="duo-title">Made for iPhone Duo.</h2>
+          <p class="lede">Open your Duo and switch to the split layout: one half of the keys under each thumb. Both thumbs can swipe at the same time, even in the same word, so a split keyboard finally types as fast as it looks.<span class="badge">PRO</span></p>
+        </div>
+      </div>
+    </section>
+
     <section class="private" aria-labelledby="private-title">
       <div class="wrap">
         <div class="head"><h2 id="private-title">What you type stays on your iPhone.</h2></div>
@@ -488,6 +497,7 @@
           <details><summary>Is it hard to learn?</summary><p>Not at first: Astrotype works like a normal keyboard from the start, with taps and one-finger swipes. Two-thumb typing is a new habit, and the app's lessons and drills walk you through it. Most people feel the rhythm within a week.</p></details>
           <details><summary>Why does it ask for Full Access?</summary><p>Only for extras: syncing your words and settings through your iCloud, haptics, and sending a problem report when you tap Send. The keyboard types fully without it, and what you type never leaves your iPhone.</p></details>
           <details><summary>Which iPhones and languages does it support?</summary><p>Any iPhone on iOS 18 or later. It types in English and Spanish, and Pro can do both at once. More languages are coming soon, and so are the app's screens in more languages (they're in English for now).</p></details>
+          <details><summary>Does it work on iPhone Duo?</summary><p>Yes, on both screens. On the big inner screen, Pro’s split layout puts half the keys under each thumb, and both thumbs can tap and swipe at once.</p></details>
           <details><summary>I used Nintype. Will this feel familiar?</summary><p>Yes. Astrotype is built around the same idea: both thumbs, taps and swipes mixed, and the word is only chosen when you press space. It's a fresh keyboard made for today's iPhones.</p></details>
           <details><summary>What happens when the trial ends?</summary><p>You keep the free keyboard, with all your learned words and settings. Pro features wait for you until you subscribe.</p></details>
           <details><summary>I need help.</summary><p>See <a href="/astrotype/support/">Support</a>, use Report an issue in the app, or email <a href="mailto:hello@stellorum.com?subject=Astrotype">hello@stellorum.com</a>.</p></details>
