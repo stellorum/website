@@ -31,7 +31,7 @@
     <h1>Privacy Policy</h1>
     <p class="updated">Effective November 23, 2026</p>
 
-    <div class="summary"><p>In short: your code, projects and agent conversations stay on your Mac. We only keep what an account needs (an email address or Apple sign-in ID, and your plan), Paddle handles payments, and the app can send crash reports and usage analytics to Sentry that aren't linked to you and contain nothing about your work. In the EEA, the UK and Switzerland it asks first; elsewhere it's on until you turn it off. We don't sell or share your data for advertising, and you can ask us to see or delete it at any time.</p></div>
+    <div class="summary"><p>In short: your code, projects and agent conversations stay on your Mac. We only keep what an account needs (an email address or Apple sign-in ID, and your plan), Paddle handles payments, and the app can send crash reports and usage analytics to Sentry and TelemetryDeck that aren't linked to you and contain nothing about your work. In the EEA, the UK and Switzerland it asks first; elsewhere it's on until you turn it off. We don't sell or share your data for advertising, and you can ask us to see or delete it at any time.</p></div>
 
     <h2>Who we are</h2>
     <p>Stellorum LLC, a California company in the United States, makes Flotilla and runs stellorum.com. We're the controller of the personal data described here. Reach us at <a href="mailto:hello@stellorum.com">hello@stellorum.com</a> about anything in this policy.</p>
@@ -53,15 +53,16 @@
     <h2>Payments</h2>
     <p>Paddle.com is the Merchant of Record for our orders. Paddle collects your payment details, billing address and tax information and handles them as an independent controller under its own <a href="https://www.paddle.com/legal/privacy">privacy policy</a>, including keeping the records tax law requires. We never see your full card number. The checkout page at billing.tinypenguin.com loads Paddle's checkout, which may use cookies or similar technology for payments and fraud prevention.</p>
 
-    <h2>Crash reports and usage analytics (Sentry)</h2>
+    <h2>Crash reports and usage analytics (Sentry and TelemetryDeck)</h2>
     <p>Flotilla uses <a href="https://sentry.io">Sentry</a>, run by Functional Software, Inc. in the United States, for crash reporting and usage analytics. Sentry processes this data for us under its <a href="https://sentry.io/privacy/">privacy policy</a>. If your Mac's region is in the EEA, the UK or Switzerland, Flotilla asks before sending anything, and sends nothing unless you agree. Elsewhere it's on by default in released versions of Flotilla. Either way you can change it at any time in Settings with "Send crash reports and usage data", and sending stops as soon as you turn it off.</p>
     <p>What Flotilla sends:</p>
     <ul>
       <li><strong>Crash reports:</strong> the stack trace of Flotilla's code when it crashes, with device details such as your Mac model, macOS version and memory, and Flotilla's version. Your home folder path is replaced with <code>~</code>, and the trail of recent actions is removed before sending.</li>
       <li><strong>Error reports:</strong> which place in Flotilla's code showed you an error, with a short fixed reason code, not the error's message.</li>
-      <li><strong>Usage metrics:</strong> counts and numbers such as app launches (with how many projects and sessions you have, your default agent and which of a few settings are on), new sessions (which agent, which checkout mode, where it was started, whether it was forked), how many agents are running, how long agent runs last and how they end, which features and pane tabs get used and which <code>flotilla</code> commands run, and every half hour the app's memory use with counts of agents, panes, windows and tabs and how long it has been open.</li>
+      <li><strong>Usage metrics:</strong> counts and numbers such as app launches (with how many projects and sessions you have, your default agent and which of a few settings are on), new sessions (which agent, which checkout mode, where it was started, whether it was forked), how many agents are running, how long agent runs last and how they end, which features and pane tabs get used and which <code>flotilla</code> commands run, every half hour the app's memory use with counts of agents, panes, windows and tabs and how long it has been open, and once a day a note that the app was used, with the week you first opened it, your Mac's region setting (not its location), whether it's a laptop or desktop, how many displays, your plan, which agents you use and rough counts of your projects, sessions and scheduled tasks. We also count when the Pro screen comes up and which Settings tabs get opened.</li>
       <li><strong>An install ID:</strong> a random ID created on your Mac so we can tell installs apart. It isn't linked to your account or email.</li>
     </ul>
+    <p>The daily note and the Pro screen count also go to <a href="https://telemetrydeck.com">TelemetryDeck</a>, run by TelemetryDeck GmbH in Germany, with the same switch, so we can see how many people use Flotilla over time. It gets your install ID only as a hash, which TelemetryDeck hashes again, under its <a href="https://telemetrydeck.com/privacy/">privacy policy</a>.</p>
     <p>It isn't linked to you: Flotilla never sends your code, file contents, prompts, messages, agent sessions or transcripts, or the names of your projects, sessions, repos or branches. Your IP address reaches Sentry as part of the connection, but we've turned off storing it, so it isn't kept with reports.</p>
     <p>We use this only to find and fix crashes and bugs and to learn which features people use. We don't combine it with your account, use it for advertising or sell it. You can withdraw consent or object at any time by turning it off.</p>
 
@@ -82,6 +83,7 @@
       <li><strong>Cloudflare</strong> hosts our billing server and its database, and counts visits to this website (service provider).</li>
       <li><strong>Resend</strong> delivers sign-in emails (service provider).</li>
       <li><strong>Sentry</strong> receives crash reports and usage analytics (service provider).</li>
+      <li><strong>TelemetryDeck</strong> receives the daily usage note and Pro screen counts (service provider).</li>
       <li><strong>Paddle</strong> sells and bills subscriptions as Merchant of Record (independent controller).</li>
       <li><strong>Apple</strong> provides Sign in with Apple, if you use it (independent controller).</li>
       <li><strong>GitHub</strong> hosts this website and Flotilla's downloads (independent controller).</li>
@@ -94,7 +96,7 @@
     <ul>
       <li>Account and subscription data: while your account exists. If you ask us to delete your account, we delete it within 30 days, except anything we must keep to meet legal obligations.</li>
       <li>Sign-in links expire after 15 minutes and sign-in codes after 5 minutes. Sessions are deleted when you sign out.</li>
-      <li>Crash reports and usage analytics: 90 days, after which Sentry deletes them.</li>
+      <li>Crash reports and usage analytics: 90 days, after which Sentry deletes them. The usage counts in TelemetryDeck: up to 2 years.</li>
       <li>Emails with us: as long as needed to help you, and up to the period tax or consumer law requires for refund and billing questions.</li>
     </ul>
 
