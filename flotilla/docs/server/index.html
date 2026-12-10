@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Run Flotilla on a server · Flotilla Docs</title>
+  <meta name="description" content="Set up Flotilla on a Mac you reach only over SSH, like a Mac mini, and use it from Flotilla Remote." />
+  <meta property="og:site_name" content="Stellorum" />
+  <meta property="og:title" content="Run Flotilla on a server · Flotilla Docs" />
+  <meta property="og:description" content="Set up Flotilla on a Mac you reach only over SSH, like a Mac mini, and use it from Flotilla Remote." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://getflotilla.dev/docs/server/" />
+  <meta property="og:image" content="https://getflotilla.dev/og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Flotilla", "item": "https://getflotilla.dev/"}, {"@type": "ListItem", "position": 2, "name": "Docs", "item": "https://getflotilla.dev/docs/"}, {"@type": "ListItem", "position": 3, "name": "Run Flotilla on a server", "item": "https://getflotilla.dev/docs/server/"}]}</script>
+  <link rel="canonical" href="https://getflotilla.dev/docs/server/" />
+  <link rel="icon" type="image/png" href="/flotilla/icon.png" />
+  <link rel="stylesheet" href="/legal.css" />
+  <link rel="stylesheet" href="/flotilla/docs/docs.css" />
+  <script src="/flotilla/docs/docs.js" defer></script>
+</head>
+<body class="docs">
+  <header>
+    <div class="bar">
+      <a class="brand" href="/flotilla/"><img src="/flotilla/rocket.png" alt="" /> Flotilla</a>
+      <nav><a href="/flotilla/docs/" aria-current="page">Docs</a><a href="/flotilla/">Download</a></nav>
+    </div>
+  </header>
+
+  <div class="docs-layout">
+    <nav id="docs-nav" class="docs-nav" aria-label="Guides"></nav>
+    <main>
+      <p class="crumbs"><a href="/flotilla/docs/">Docs</a> / Going further</p>
+      <h1>Run Flotilla on a server</h1>
+      <p class="lede">Keep your agents running on a Mac you don't sit at, like a Mac mini in a closet, and use them from Flotilla Remote on your iPhone or iPad. You can set it all up over SSH, without a screen.</p>
+
+      <h2 id="mac">Get the Mac ready</h2>
+      <p>Flotilla runs in your desktop session, so the Mac has to log you in by itself when it starts, and stay awake. Over SSH, run:</p>
+      <pre><code>sudo sysadminctl -autologin set -userName "$USER" -password -
+sudo pmset -a sleep 0 disksleep 0
+sudo pmset -a autorestart 1</code></pre>
+      <p>Automatic login needs FileVault turned off (<code>fdesetup status</code> tells you). Restart the Mac with <code>sudo reboot</code> so you're logged in.</p>
+      <p>Then <a href="/flotilla/">download Flotilla</a> and put it in Applications. Over SSH you can copy the app from another Mac with <code>scp</code>, or download and unzip it with <code>curl</code> and <code>ditto -x -k</code>. Your agents also need their own tools signed in: run <code>claude</code> once to log in to Claude Code, and <code>gh auth login</code> for pull requests.</p>
+
+      <h2 id="start">Start Flotilla</h2>
+      <p>Flotilla's command ships inside the app. Give it a short name in your shell (add the line to <code>~/.zshrc</code> to keep it):</p>
+      <pre><code>alias flotilla=/Applications/Flotilla.app/Contents/Helpers/flotilla
+flotilla server start
+flotilla server setup</code></pre>
+      <p><code>start</code> opens Flotilla with no window and turns on <b>Run in the background</b>, so it opens again whenever the Mac starts or Flotilla quits unexpectedly. <code>setup</code> installs Flotilla's hook for your agents, then lists the tools they need and whether each is there. <code>flotilla server status</code> shows how everything stands at any time.</p>
+
+      <h2 id="projects">Add your projects</h2>
+      <p>Clone your repos with <code>git clone</code> as usual, then add each one:</p>
+      <pre><code>flotilla server project add ~/Developer/my-app
+flotilla server project add ~/Developer/web ~/Developer/api --name Shop</code></pre>
+      <p>Several folders make one project, named after the first unless you pass <code>--name</code>.</p>
+
+      <h2 id="pair">Pair your phone</h2>
+      <pre><code>flotilla server pair</code></pre>
+      <p>This turns on Flotilla Remote and draws a code in your terminal. In Flotilla Remote on your iPhone or iPad, tap <b>Add a Mac</b> and scan it, or paste the link printed under it. When both show the same six digits, answer <kbd>y</kbd> in the terminal. To give the Mac a friendlier name in Remote, run <code>flotilla server name Mac mini</code>.</p>
+
+      <h2 id="pro">Sign in to Pro <span class="badge">PRO</span></h2>
+      <pre><code>flotilla server sign-in you@example.com</code></pre>
+      <p>Flotilla emails you a sign-in link. Copy the link from the email (don't open it), then pass it back:</p>
+      <pre><code>flotilla server sign-in 'flotilla://auth?code=…'</code></pre>
+
+      <h2 id="day-to-day">Day to day</h2>
+      <p>From here on you start agents, answer them and read their terminals from Flotilla Remote. A message to an agent that isn't running starts it in the background. To stop Flotilla, run <code>flotilla server quit</code> (add <code>--stop-agents</code> to stop the agents too); quitting any other way counts as a crash, and Flotilla opens again. <code>flotilla server background off</code> stops it opening at login.</p>
+      <p>To keep Flotilla up to date without a screen, run <code>flotilla updates on</code>: it installs new versions by itself when no agent is working.</p>
+      <div class="tip"><p>Sitting at a Mac with a screen works too: turn on <b>Run in the background</b> in Settings › Agents and Flotilla keeps running after you close its windows. Click it in the Dock to bring a window back.</p></div>
+      <nav id="pager" class="pager" aria-label="Previous and next guide"></nav>
+    </main>
+  </div>
+
+  <footer>
+    <div class="bar"><span>© 2026 Stellorum LLC</span><a href="mailto:hello@stellorum.com">hello@stellorum.com</a></div>
+  </footer>
+  <!-- Cloudflare Web Analytics: cookieless page-view counts, see /privacy/ -->
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "5aa902c4d59040669014a87fd06ae7e8"}'></script>
+</body>
+</html>

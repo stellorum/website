@@ -76,6 +76,7 @@
       <p>To keep that Mac up to date too, turn on <b>Install updates when idle</b> in Settings › General. If you only reach the Mac over SSH, run this there instead:</p>
       <pre><code>/Applications/Flotilla.app/Contents/Helpers/flotilla updates on</code></pre>
       <p>Flotilla then downloads each update and installs it once every agent has been idle and nobody has used the Mac for 10 minutes, restarting with no window or click needed. <code>updates status</code> shows which version is running and whether one is waiting, <code>updates check</code> looks for one right away, and <code>updates off</code> turns it off.</p>
+      <p>No screen on that Mac, only SSH? <a href="/flotilla/docs/server/">Run Flotilla on a server</a> sets it all up from the terminal.</p>
 
       <h2 id="repos">Projects with several repos <span class="badge">PRO</span></h2>
       <p>If your work spans repositories, like an app and its API, add them all to one project. Each agent gets a checkout of every repo and starts in the first one. Adding a repo tells Claude Code you trust it, so its agents don't ask each time they start.</p>
