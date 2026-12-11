@@ -46,6 +46,9 @@
         <li><strong>Any agent:</strong> check that "Flotilla hook and CLI" is green in Settings › Setup.</li>
       </ul>
 
+      <h2 id="macos-prompt">A macOS dialog asks for permission and the agent waits</h2>
+      <p>Dialogs like "Flotilla would like to access files in your Documents folder" come from macOS, not from the agent, so you can't answer them from Flotilla Remote or the agent's pane. Answer it at the Mac, then allow the rest ahead of time in <a href="/flotilla/docs/install/#permissions">Settings › Setup › Permissions</a>. Full Disk Access alone stops every file and folder prompt.</p>
+
       <h2 id="prs">Pull requests don't show up</h2>
       <ul>
         <li>Check that "GitHub CLI" is green in Settings › Setup. If not, click <b>Run</b> beside <code>gh auth login</code> there.</li>
