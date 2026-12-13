@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Flotilla Remote · Flotilla Docs</title>
+  <meta name="description" content="Use your Mac&#39;s agents from your iPhone or iPad: pair, read and answer, start agents, use the terminal and talk to them." />
+  <meta property="og:site_name" content="Stellorum" />
+  <meta property="og:title" content="Flotilla Remote · Flotilla Docs" />
+  <meta property="og:description" content="Use your Mac&#39;s agents from your iPhone or iPad: pair, read and answer, start agents, use the terminal and talk to them." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://getflotilla.dev/docs/remote/" />
+  <meta property="og:image" content="https://getflotilla.dev/og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Flotilla", "item": "https://getflotilla.dev/"}, {"@type": "ListItem", "position": 2, "name": "Docs", "item": "https://getflotilla.dev/docs/"}, {"@type": "ListItem", "position": 3, "name": "Flotilla Remote", "item": "https://getflotilla.dev/docs/remote/"}]}</script>
+  <link rel="canonical" href="https://getflotilla.dev/docs/remote/" />
+  <link rel="icon" type="image/png" href="/flotilla/icon.png" />
+  <link rel="stylesheet" href="/legal.css" />
+  <link rel="stylesheet" href="/flotilla/docs/docs.css" />
+  <script src="/flotilla/docs/docs.js" defer></script>
+</head>
+<body class="docs">
+  <header>
+    <div class="bar">
+      <a class="brand" href="/flotilla/"><img src="/flotilla/rocket.png" alt="" /> Flotilla</a>
+      <nav><a href="/flotilla/docs/" aria-current="page">Docs</a><a href="/flotilla/">Download</a></nav>
+    </div>
+  </header>
+
+  <div class="docs-layout">
+    <nav id="docs-nav" class="docs-nav" aria-label="Guides"></nav>
+    <main>
+      <p class="crumbs"><a href="/flotilla/docs/">Docs</a> / Going further</p>
+      <h1>Flotilla Remote</h1>
+      <p class="lede">Flotilla Remote is the iPhone and iPad app for your Mac&#39;s agents. See what each one is doing, answer the ones that need you, start new ones and read their terminals, wherever you are. Your agents keep running on your Mac; the app only shows and steers them.</p>
+
+      <h2 id="pair">Pair your Mac</h2>
+      <ol>
+        <li>On your Mac, open Flotilla and turn on <b>Flotilla Remote</b> in Settings › Labs.</li>
+        <li>In Settings › Remote, click <b>Add Device</b>. Flotilla shows a code.</li>
+        <li>Install Flotilla Remote from the App Store, tap <b>Add a Mac</b> and scan the code. No camera? Copy the link under the code and paste it instead.</li>
+        <li>Both show the same six digits. If they match, click <b>Allow</b> on the Mac.</li>
+      </ol>
+      <p>You can pair several iPhones and iPads with one Mac, and one phone with several Macs: tap <b>Add a Mac</b> in the app&#39;s Settings for the next. The Mac&#39;s name in the app comes from the <b>Name</b> field in Settings › Remote. To unpair, remove the device in Settings › Remote on the Mac, or the Mac in the app&#39;s Settings.</p>
+      <div class="tip"><p>No Mac at hand? Tap <b>Try the Demo</b> on the app&#39;s first screen to look around made-up agents that answer. <b>Exit Demo</b> at the bottom of the list goes back.</p></div>
+
+      <h2 id="list">Your agents</h2>
+      <p>The list shows your agents by project, as the Mac&#39;s sidebar does, with the Commander at the top. The line under each says what it is doing now, and its pull requests and links sit beside it. Touch and hold an agent for its actions, like putting it to sleep or stopping its session.</p>
+
+      <h2 id="answer">Read and answer</h2>
+      <p>Tap an agent to open its conversation: your messages, its replies, and each step it took as a gray line you tap to see the command or change. When it asks a question or needs permission, answer right there. Type a message to send it more work, with pictures from your library or camera if you like. <b>Terminal</b> at the top shows the agent&#39;s own terminal, live, and you can type in it.</p>
+
+      <h2 id="start">Start an agent</h2>
+      <p>Tap <b>+</b> at the top of the list, or the <b>+</b> beside a project&#39;s name. Pick a project, type the first message and send it: the agent starts working on it and is named after it. The buttons over the message pick the agent and model, and where it works: a new branch, the main checkout, or alongside another agent.</p>
+
+      <h2 id="voice">Talk instead of typing</h2>
+      <p>Tap the microphone in an empty message box to dictate. For a hands-free conversation, tap the waveform button where Send goes: what you say is sent when you pause, and replies and questions are read back to you, even with your phone locked. The waveform at the top of the list talks to the Commander, which tells you when any agent finishes or needs you. Speech is recognized on your iPhone or iPad. Pick the voice and its speed in Settings › Voice Mode.</p>
+
+      <h2 id="notifications">Notifications</h2>
+      <p>Flotilla Remote tells you when an agent needs you and when all of them are done, even with the app closed. Choose which notifications you get on the Mac in Settings › Notifications, or for one phone by tapping the Mac in the app&#39;s Settings.</p>
+
+      <h2 id="security">Privacy and Face ID</h2>
+      <p>Your phone and Mac talk through Stellorum&#39;s relay, end-to-end encrypted: the relay passes sealed messages along and can&#39;t read them. Before you message, answer or start an agent, the app asks for Face ID; one unlock lasts 15 minutes or until your phone locks, and you can turn it off in Settings. The Mac has to be awake with Flotilla open for the app to reach it. To keep a Mac available while you&#39;re away, see <a href="/flotilla/docs/server/">Run Flotilla on a server</a>.</p>
+      <nav id="pager" class="pager" aria-label="Previous and next guide"></nav>
+    </main>
+  </div>
+
+  <footer>
+    <div class="bar"><span>© 2026 Stellorum LLC</span><a href="mailto:hello@stellorum.com">hello@stellorum.com</a></div>
+  </footer>
+  <!-- Cloudflare Web Analytics: cookieless page-view counts, see /privacy/ -->
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "5aa902c4d59040669014a87fd06ae7e8"}'></script>
+</body>
+</html>
