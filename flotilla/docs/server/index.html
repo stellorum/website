@@ -37,7 +37,7 @@
       <p class="lede">Keep your agents running on a Mac you don't sit at, like a Mac mini in a closet, and use them from Flotilla Remote on your iPhone or iPad. You can set it all up over SSH, without a screen.</p>
 
       <h2 id="mac">Get the Mac ready</h2>
-      <p>Flotilla runs in your desktop session, so the Mac has to log you in by itself when it starts, and stay awake. Over SSH, run:</p>
+      <p>The Flotilla app runs in your desktop session, so the Mac has to log you in by itself when it starts, and stay awake. (To run with no desktop session, see <a href="#no-desktop">With no desktop at all</a>.) Over SSH, run:</p>
       <pre><code>sudo sysadminctl -autologin set -userName "$USER" -password -
 sudo pmset -a sleep 0 disksleep 0
 sudo pmset -a autorestart 1</code></pre>
@@ -50,6 +50,20 @@ sudo pmset -a autorestart 1</code></pre>
 flotilla server start
 flotilla server setup</code></pre>
       <p><code>start</code> opens Flotilla with no window and turns on <b>Run in the background</b>, so it opens again whenever the Mac starts or Flotilla quits unexpectedly. <code>setup</code> installs Flotilla's hook for your agents, then lists the tools they need and whether each is there. <code>flotilla server status</code> shows how everything stands at any time.</p>
+
+      <h2 id="no-desktop">With no desktop at all</h2>
+      <p>You can skip automatic login. Flotilla's server can start with the Mac itself, before anyone logs in, so FileVault can stay on and the Mac never shows a desktop. Instead of <code>flotilla server start</code>, run:</p>
+      <pre><code>flotilla server install</code></pre>
+      <p>It asks for your password once, to register the server with macOS, then shows how everything stands. From then on it starts whenever the Mac does. <code>flotilla server quit</code> stops it until you run <code>flotilla server start</code> or restart the Mac, and <code>flotilla server uninstall</code> takes it out again. Its log is in <code>~/Library/Logs/Flotilla/flotillad.log</code>. Everything below works the same way: add projects, pair your phone, sign in.</p>
+      <p>A few things are different with nobody logged in:</p>
+      <ul>
+        <li><b>Claude Code needs a token.</b> Its login lives in your keychain, which stays locked until you log in at the screen. On a computer with a browser, run <code>claude setup-token</code>, then add <code>export CLAUDE_CODE_OAUTH_TOKEN=…</code> with that token to <code>~/.zshrc</code> on the server. Flotilla reads it when the server starts.</li>
+        <li><b>Flotilla's own keys move out of the keychain</b> for the same reason, into a folder only your account can read. If Flotilla was already running when you installed, your paired devices and Pro sign-in carry over. Otherwise pair and sign in again.</li>
+        <li><b>Nothing can ask you.</b> macOS can't show a permission prompt, so allow what your agents need under <b>Settings › Setup</b> first, on a day you're at the Mac. A repo's own setup command runs only if you start the agent from a Mac that already allowed it.</li>
+        <li><b>Agents have no screen.</b> Anything that needs the desktop, like a simulator window or controlling another app, won't work.</li>
+        <li><b>Updates come with the app.</b> Replace Flotilla in Applications to update, then run <code>flotilla server quit</code> and <code>flotilla server start</code>.</li>
+      </ul>
+      <p>You can still open Flotilla on that Mac when you're at it. The app takes over while it's open, with your agents as they were, and the server picks them up again when you quit.</p>
 
       <h2 id="projects">Add your projects</h2>
       <p>Clone your repos with <code>git clone</code> as usual, then add each one:</p>
