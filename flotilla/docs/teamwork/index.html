@@ -47,14 +47,15 @@
         <li>"Set up a scheduled task that runs the full test suite every night."</li>
       </ul>
       <p>New agents appear in the sidebar like any other, so you stay in charge. You can open, redirect or stop any of them.</p>
+      <p>An agent that starts helpers runs them in the background, so they don't take over your screen; click one in the sidebar to watch it. To have one show up next to you, say so: "open this in a new pane." Agents started on one of your <a href="/flotilla/docs/server/">servers</a> always run in the background there, since you're not at that Mac.</p>
 
       <h2 id="how">How agents do it</h2>
       <p>Agents use a command called <code>flotilla</code> that comes with the app. You can use it too, from any agent's <b>Terminal</b> tab:</p>
       <table>
         <tbody>
           <tr><td><code>flotilla agents</code></td><td>List every agent and what it's doing.</td></tr>
-          <tr><td><code>flotilla new fix-login --prompt "…"</code></td><td>Start a new agent on a task.</td></tr>
-          <tr><td><code>flotilla fork</code></td><td>Start a copy of this agent, conversation included.</td></tr>
+          <tr><td><code>flotilla new fix-login --prompt "…"</code></td><td>Start a new agent on a task, in the background. Add <code>--open</code> to show it in a pane beside this one.</td></tr>
+          <tr><td><code>flotilla fork</code></td><td>Start a copy of this agent, conversation included, in the background. <code>--open</code> shows it beside this one.</td></tr>
           <tr><td><code>flotilla send api-auth "…"</code></td><td>Message another agent. Add <code>--wait</code> to wait for its answer.</td></tr>
           <tr><td><code>flotilla send api-auth "…" --file shot.png</code></td><td>Send a file or image with the message, up to 5 MB each. Repeat <code>--file</code> for more. It reaches agents on your <a href="/flotilla/docs/server/">servers</a> too, and they can send files back.</td></tr>
           <tr><td><code>flotilla wait api-auth</code></td><td>Wait until another agent finishes or needs someone, and show what it said.</td></tr>
