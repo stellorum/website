@@ -41,18 +41,18 @@
       <table>
         <thead><tr><th></th><th>State</th><th>What it means</th></tr></thead>
         <tbody>
-          <tr><td class="glyph" style="color:#a6e3a1">▶</td><td>Working</td><td>Busy. The line shows what it's running right now, or how long it's been at it.</td></tr>
-          <tr><td class="glyph" style="color:#f28ca8">▲</td><td>Blocked</td><td>Needs your permission to run something. "needs: approval"</td></tr>
-          <tr><td class="glyph" style="color:#f28ca8">✋</td><td>Waiting</td><td>Asked you a question, or wants you to approve its plan.</td></tr>
-          <tr><td class="glyph" style="color:#f2cc73">✓</td><td>Done</td><td>Finished its turn. Time to look at what it did.</td></tr>
-          <tr><td class="glyph" style="color:#8ab5fa">◷</td><td>In review</td><td>Its pull request is open. The line shows checks and reviews, like "#42 · 2 pending" or "#42 approved".</td></tr>
-          <tr><td class="glyph" style="color:#cca6f7">●</td><td>Merged</td><td>Its pull request is merged. You can clean it up.</td></tr>
+          <tr><td class="glyph" style="color:#5fd57a">▶</td><td>Working</td><td>Busy. The line shows what it's running right now, or how long it's been at it.</td></tr>
+          <tr><td class="glyph" style="color:#ff6b6b">▲</td><td>Blocked</td><td>Needs your permission to run something. "needs: approval"</td></tr>
+          <tr><td class="glyph" style="color:#ff6b6b">✋</td><td>Waiting</td><td>Asked you a question, or wants you to approve its plan.</td></tr>
+          <tr><td class="glyph" style="color:#ffcf40">✓</td><td>Done</td><td>Finished its turn. Time to look at what it did.</td></tr>
+          <tr><td class="glyph" style="color:#5c9dff">◷</td><td>In review</td><td>Its pull request is open. The line shows checks and reviews, like "#42 · 2 pending" or "#42 approved".</td></tr>
+          <tr><td class="glyph" style="color:#bd85fa">●</td><td>Merged</td><td>Its pull request is merged. You can clean it up.</td></tr>
           <tr><td class="glyph" style="color:#8f9abb">☾</td><td>Asleep</td><td>Put to sleep to save memory. It wakes up right where it left off.</td></tr>
           <tr><td class="glyph" style="color:#8f9abb">◌</td><td>Stopped</td><td>Not running. Its conversation is saved, and opening it picks up again.</td></tr>
         </tbody>
       </table>
       <p>Red means it's your turn. If nothing in the sidebar is red, every agent is either working or done.</p>
-      <p>Prefer other colors? Pick your own for Working, Needs you (blocked and waiting), Done and Merged under Settings &gt; Notifications &gt; Status Colors. They show in the sidebar, for agents on servers you control too, in each pane's header, and for this Mac's agents in Flotilla Remote, and Reset puts a color back.</p>
+      <p>Prefer other colors? Pick your own for Working, Needs you (blocked and waiting), Done and Merged under Settings &gt; Notifications &gt; Status Colors. They show in the sidebar, for agents on servers you control too, in each pane's header, and for this Mac's agents in Flotilla Remote, and Reset puts a color back. Pick one of the twelve presets, or the rainbow circle for any color. Each preset comes in a dark and a light version, so it reads well in Flotilla Remote's light mode too; a color of your own looks the same in both.</p>
       <p>An agent can also write its own line, for work Flotilla can't see by itself, like a build or deploy it left running after its turn: "deploying to staging". That line stays until the agent's next turn starts, unless it needs you, in which case you'll see what it needs instead.</p>
       <div class="tip"><p>A yellow "ctx" figure on a row means the agent is running low on context. A good moment to wrap up its task or start a fresh one.</p></div>
 
