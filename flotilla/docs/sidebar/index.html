@@ -56,6 +56,17 @@
       <p>An agent can also write its own line, for work Flotilla can't see by itself, like a build or deploy it left running after its turn: "deploying to staging". That line stays until the agent's next turn starts, unless it needs you, in which case you'll see what it needs instead.</p>
       <div class="tip"><p>A yellow "ctx" figure on a row means the agent is running low on context. A good moment to wrap up its task or start a fresh one.</p></div>
 
+      <h2 id="grid">Every agent at a glance</h2>
+      <p>At the top of the Projects tab, under the commander, a grid shows every agent as a small square: yours, and with <a href="/flotilla/docs/remote/">Remote</a>, those on each server you control, one row per server with its icon at the start. A square's fill, shape and symbol say what the agent is doing, so you can read it without telling colors apart:</p>
+      <ul>
+        <li><strong>Solid with ▶</strong>: working.</li>
+        <li><strong>Solid with ! and a ring</strong>: needs you.</li>
+        <li><strong>Outlined with ✓</strong>: done, or its pull request merged.</li>
+        <li><strong>Faint</strong>: idle. <strong>Dashed</strong>: stopped or asleep.</li>
+      </ul>
+      <p>A line under the squares gives each project's color. Rest the pointer on a square to see what that agent is doing, and click it to open the agent, as you would its row. Under the grid, a line counts who needs you, who's working and who's done, and the agents that need you are listed right below it, the one waiting longest first.</p>
+      <p>To keep an agent near the top, right-click its row or square and choose <strong>Star</strong>. It shows under <strong>Starred</strong>, below the grid, and stays in its project too.</p>
+
       <h2 id="open">Open an agent</h2>
       <ul>
         <li>Click a row to open the agent in a new pane. New panes line up in the same order as the sidebar, so the commander comes first; a pane you place or move yourself stays put.</li>
@@ -68,7 +79,7 @@
       <h2 id="tabs">Projects, PRs and Scheduled</h2>
       <p>The bar at the top of the sidebar switches between three lists:</p>
       <ul>
-        <li><strong>Projects</strong> <kbd>⌘1</kbd>: your agents, by project, under the <a href="/flotilla/docs/commander/">commander</a>. Click a project's name to fold it away.</li>
+        <li><strong>Projects</strong> <kbd>⌘1</kbd>: the <a href="/flotilla/docs/commander/">commander</a>, the grid and Starred, then your agents by project under the Projects heading. Click a project's name to fold it away.</li>
         <li><strong>PRs</strong> <kbd>⌘2</kbd>: your open, draft and recently closed pull requests, whichever agent made them.</li>
         <li><strong>Scheduled</strong> <kbd>⌘3</kbd>: agents that run on a schedule. More on these in <a href="/flotilla/docs/scheduled/">Scheduled</a>.</li>
       </ul>
