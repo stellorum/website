@@ -64,7 +64,7 @@
 
       <h2 id="done">Done with an agent?</h2>
       <p>Once its work is merged, delete the agent: press <kbd>⌥Q</kbd>, or right-click its row and choose <b>Delete Session</b>. That stops it and removes its checkout. Its branch stays.</p>
-      <p>Before deleting, Flotilla checks that nothing would be lost. If the agent is mid-task, has a pull request still open, or has changes that aren't committed or pushed, it tells you exactly what, and you can still choose <b>Delete Anyway</b>.</p>
+      <p>Before deleting, Flotilla checks that nothing would be lost. If the agent is mid-task or has changes that aren't committed or pushed, it tells you exactly what, and you can still choose <b>Delete Anyway</b>. An open pull request doesn't stop a delete: it stays open on GitHub with everything already pushed to it. The same goes for deleting an agent from Flotilla Remote, which only deletes when nothing would be lost.</p>
       <p>To clear out a whole batch at once, press <kbd>⌥⇧Q</kbd> (<b>Delete All Completed Sessions</b>). It deletes every agent whose pull requests are merged or closed and that has nothing left to lose, and leaves the rest alone.</p>
 
       <h2 id="storage">Keep your disk from filling up</h2>
