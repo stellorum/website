@@ -4,10 +4,10 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>The commander · Flotilla Docs</title>
-  <meta name="description" content="The commander is one agent above all your Flotilla projects: it starts agents in the right place, passes your messages on and answers quick questions." />
+  <meta name="description" content="The commander is one session above all your Flotilla projects: it starts sessions in the right place, passes your messages on and answers quick questions." />
   <meta property="og:site_name" content="Stellorum" />
   <meta property="og:title" content="The commander · Flotilla Docs" />
-  <meta property="og:description" content="The commander is one agent above all your Flotilla projects: it starts agents in the right place, passes your messages on and answers quick questions." />
+  <meta property="og:description" content="The commander is one session above all your Flotilla projects: it starts sessions in the right place, passes your messages on and answers quick questions." />
   <meta property="og:type" content="article" />
   <meta property="og:url" content="https://getflotilla.dev/docs/commander/" />
   <meta property="og:image" content="https://getflotilla.dev/og.png" />
@@ -34,32 +34,32 @@
     <main>
       <p class="crumbs"><a href="/flotilla/docs/">Docs</a> / Going further</p>
       <h1>The commander <span class="badge">PRO</span></h1>
-      <p class="lede">The commander is one agent above all your projects. Tell it what you want done and it starts agents in the right project, passes your messages on, and keeps track of it all, so you don't have to pick a project or open a new agent for every little thing.</p>
+      <p class="lede">The commander is one session above all your projects. Tell it what you want done and it starts sessions in the right project, passes your messages on, and keeps track of it all, so you don't have to pick a project or open a new session for every little thing.</p>
 
       <h2 id="open">Talk to the commander</h2>
-      <p>The commander sits at the top of the <b>Projects</b> list in the sidebar, above every project. Click it, or press <kbd>⌥1</kbd>: it's always first, so it's always <kbd>⌥1</kbd>. It opens as the first pane too, at the top left of your agents. Then just ask:</p>
+      <p>The commander sits at the top of the <b>Projects</b> list in the sidebar, above every project. Click it, or press <kbd>⌥1</kbd>: it's always first, so it's always <kbd>⌥1</kbd>. It opens as the first pane too, at the top left of your sessions. Then just ask:</p>
       <ul>
         <li>"Fix the login crash from this morning's Sentry issues in the iOS app."</li>
-        <li>"Tell the checkout agent to use the new API instead."</li>
+        <li>"Tell the checkout session to use the new API instead."</li>
         <li>"What's everyone working on? Anything waiting on me?"</li>
         <li>"Where do we parse the config file in the web app?"</li>
       </ul>
 
       <h2 id="what">What it does</h2>
       <ul>
-        <li><strong>Starts agents:</strong> it picks the project, writes the agent a clear brief, and starts it. Related small tasks go to one agent together rather than one agent each.</li>
-        <li><strong>Passes messages on:</strong> to any agent, saying they're from you.</li>
-        <li><strong>Keeps track:</strong> agents it starts report back to it when they open a pull request, finish or get stuck, and it tells you what needs you.</li>
-        <li><strong>Answers quick questions:</strong> it can read the code in all your projects, and use tools you've connected, like your issue tracker, without starting an agent for it.</li>
+        <li><strong>Starts sessions:</strong> it picks the project, writes the session a clear brief, and starts it. Related small tasks go to one session together rather than one session each.</li>
+        <li><strong>Passes messages on:</strong> to any session, saying they're from you.</li>
+        <li><strong>Keeps track:</strong> sessions it starts report back to it when they open a pull request, finish or get stuck, and it tells you what needs you.</li>
+        <li><strong>Answers quick questions:</strong> it can read the code in all your projects, and use tools you've connected, like your issue tracker, without starting a session for it.</li>
       </ul>
-      <p>The commander coordinates; agents do the work. It doesn't make commits or branches itself, so every change still happens in an agent you can follow, review and merge as usual.</p>
+      <p>The commander coordinates; sessions do the work. It doesn't make commits or branches itself, so every change still happens in a session you can follow, review and merge as usual.</p>
 
       <h2 id="memory">It remembers</h2>
       <p>The commander keeps notes in its own folder: what's in flight, what happened the last few days, and what it has learned about you and your projects, like how you like things done. Tell it a preference once and it keeps it.</p>
-      <p>After a couple of idle hours it goes to sleep, and the next time you need it, it starts a fresh conversation from those notes. Its conversations stay short and quick without you having to manage them. With its pane closed it sleeps after 5 idle minutes instead, and wakes on the same conversation when you or an agent message it.</p>
+      <p>After a couple of idle hours it goes to sleep, and the next time you need it, it starts a fresh conversation from those notes. Its conversations stay short and quick without you having to manage them. With its pane closed it sleeps after 5 idle minutes instead, and wakes on the same conversation when you or a session message it.</p>
       <div class="tip"><p>Right-click the commander and choose <b>Start New Conversation</b> to start fresh right away. <kbd>⌥W</kbd> closes its pane and leaves it working if it's busy; <kbd>⌥Q</kbd> stops it, and it starts a new conversation the next time you open it.</p></div>
 
-      <p>Agents the commander starts use the <a href="/flotilla/docs/first-agent/#model">model you set for their project</a>. Ask for another when you want one: "start it on Opus".</p>
+      <p>Sessions the commander starts use the <a href="/flotilla/docs/first-agent/#model">model you set for their project</a>. Ask for another when you want one: "start it on Opus".</p>
 
       <h2 id="settings">Settings</h2>
       <p>Open Settings › Commander, or right-click the commander and choose <b>Commander Settings…</b>, to:</p>
@@ -67,7 +67,7 @@
         <li>Turn the commander on or off. Off, it leaves the sidebar; its notes are kept for when you turn it back on.</li>
         <li>Choose the agent it runs: Claude Code, Codex or Cursor.</li>
         <li>Choose how much it does itself: <b>Answer more itself</b>, <b>Balanced</b> or <b>Delegate almost everything</b>.</li>
-        <li>Add your own instructions for it, like "Ask me before starting more than three agents."</li>
+        <li>Add your own instructions for it, like "Ask me before starting more than three sessions."</li>
         <li><b>Open Folder</b> to see its notes, or <b>Clear Memory…</b> to have it forget everything.</li>
       </ul>
       <p>From a terminal, <code>flotilla settings commander</code> shows the same choices, and <code>flotilla settings set commander.runs codex</code> changes one (see <a href="/flotilla/docs/server/#settings">Change settings</a>).</p>

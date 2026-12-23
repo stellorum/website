@@ -4,10 +4,10 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Scheduled tasks · Flotilla Docs</title>
-  <meta name="description" content="Run Flotilla agents on a schedule with scheduled tasks: create one, read its results and answer its questions." />
+  <meta name="description" content="Run Flotilla sessions on a schedule with scheduled tasks: create one, read its results and answer its questions." />
   <meta property="og:site_name" content="Stellorum" />
   <meta property="og:title" content="Scheduled tasks · Flotilla Docs" />
-  <meta property="og:description" content="Run Flotilla agents on a schedule with scheduled tasks: create one, read its results and answer its questions." />
+  <meta property="og:description" content="Run Flotilla sessions on a schedule with scheduled tasks: create one, read its results and answer its questions." />
   <meta property="og:type" content="article" />
   <meta property="og:url" content="https://getflotilla.dev/docs/scheduled/" />
   <meta property="og:image" content="https://getflotilla.dev/og.png" />
@@ -34,7 +34,7 @@
     <main>
       <p class="crumbs"><a href="/flotilla/docs/">Docs</a> / Going further</p>
       <h1>Scheduled tasks</h1>
-      <p class="lede">Some work comes round again and again: triaging new issues, checking dependencies, summing up the day. A scheduled task starts an agent for it on a schedule.</p>
+      <p class="lede">Some work comes round again and again: triaging new issues, checking dependencies, summing up the day. A scheduled task starts a session for it on a schedule.</p>
 
       <h2 id="create">Create a scheduled task</h2>
       <ol class="steps">
@@ -43,7 +43,7 @@
         <li>Describe what it should do each time, what's worth your attention, and how much it may do on its own. For example: "Check for outdated dependencies. Open a pull request for patch updates if the tests pass. Ask me before any major version upgrade."</li>
         <li>Choose <b>When</b> it runs. Pick a schedule with the controls, or type one in plain words.</li>
         <li>Choose where it <b>Runs in</b>: one of your projects, or <b>No repository</b> for work that doesn't need code, like summarizing your inbox.</li>
-        <li>Optionally pick a <b>Model</b> for its runs, say a smaller one for a simple check. Left on <b>Default</b>, it uses the project's model, or the one in Settings › Agents.</li>
+        <li>Optionally pick a <b>Model</b> for its runs, say a smaller one for a simple check. Left on <b>Default</b>, it uses the project's model, or the one in Settings › Sessions.</li>
         <li>Click <b>Create Scheduled Task</b>.</li>
       </ol>
       <p>Schedules you can type:</p>
@@ -57,21 +57,21 @@
       </table>
       <p>Scheduled tasks run while Flotilla is open. If your Mac was asleep or Flotilla was closed at run time, the scheduled task runs once when it can.</p>
 
-      <h2 id="runs">Each run is an agent</h2>
-      <p>When a scheduled task runs, it starts an ordinary agent, so you can open it and watch, or talk to it, like any other. A run that finds nothing to do quietly removes itself. One that runs past its time limit (10 minutes, unless you change it) is stopped, unless it's waiting on you.</p>
+      <h2 id="runs">Each run is a session</h2>
+      <p>When a scheduled task runs, it starts an ordinary session, so you can open it and watch, or talk to it, like any other. A run that finds nothing to do quietly removes itself. One that runs past its time limit (10 minutes, unless you change it) is stopped, unless it's waiting on you.</p>
       <p>Click a scheduled task to see its page: a <b>Briefing</b> the scheduled task writes as it goes, its current run, and a history of past runs, each with a one-line result like "Bumped 3 patch versions, opened #431."</p>
       <div class="tip"><p>Click <b>Run Now</b> on a new scheduled task to see how it does before its first scheduled run.</p></div>
 
       <h2 id="ask">When a scheduled task needs a decision</h2>
-      <p>A scheduled task can stop and ask you, for example to approve a risky change. Its row in the sidebar shows a bell, you get a notification, and its page shows the question with buttons to answer, plus room for a note. Your answer goes straight back to the agent and it carries on.</p>
+      <p>A scheduled task can stop and ask you, for example to approve a risky change. Its row in the sidebar shows a bell, you get a notification, and its page shows the question with buttons to answer, plus room for a note. Your answer goes straight back to the session and it carries on.</p>
 
       <h2 id="manage">Pause, edit and more</h2>
       <ul>
         <li>Switch a scheduled task's toggle in the sidebar off to pause it, or right-click it for <b>Pause</b>, <b>Run Now</b> and <b>Edit Scheduled Task…</b>.</li>
-        <li>Already have an agent doing something you'd like to repeat? Right-click it and choose <b>Make Recurring…</b>.</li>
+        <li>Already have a session doing something you'd like to repeat? Right-click it and choose <b>Make Recurring…</b>.</li>
         <li>Keep a to-do list in Markdown? Under <b>Briefing file</b> in the scheduled task's settings, choose that file and the scheduled task uses it as its page.</li>
         <li>Away from your Mac? <a href="/flotilla/docs/remote/#scheduled">Flotilla Remote</a> lists your scheduled tasks on your iPhone or iPad, where you can read their briefings, run, pause, edit and create them.</li>
-        <li>You can also just ask an agent: "set up a scheduled task that checks for new Sentry issues every morning".</li>
+        <li>You can also just ask a session: "set up a scheduled task that checks for new Sentry issues every morning".</li>
       </ul>
       <div class="note"><p>Flotilla Free includes one scheduled task. <a href="/flotilla/docs/pro/">Pro</a> has no limit.</p></div>
       <nav id="pager" class="pager" aria-label="Previous and next guide"></nav>

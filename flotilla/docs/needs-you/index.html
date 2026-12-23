@@ -3,18 +3,18 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>When an agent needs you · Flotilla Docs</title>
-  <meta name="description" content="How Flotilla tells you an agent needs you, and how to answer questions, plans and permission prompts." />
+  <title>When a session needs you · Flotilla Docs</title>
+  <meta name="description" content="How Flotilla tells you a session needs you, and how to answer questions, plans and permission prompts." />
   <meta property="og:site_name" content="Stellorum" />
-  <meta property="og:title" content="When an agent needs you · Flotilla Docs" />
-  <meta property="og:description" content="How Flotilla tells you an agent needs you, and how to answer questions, plans and permission prompts." />
+  <meta property="og:title" content="When a session needs you · Flotilla Docs" />
+  <meta property="og:description" content="How Flotilla tells you a session needs you, and how to answer questions, plans and permission prompts." />
   <meta property="og:type" content="article" />
   <meta property="og:url" content="https://getflotilla.dev/docs/needs-you/" />
   <meta property="og:image" content="https://getflotilla.dev/og.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Flotilla", "item": "https://getflotilla.dev/"}, {"@type": "ListItem", "position": 2, "name": "Docs", "item": "https://getflotilla.dev/docs/"}, {"@type": "ListItem", "position": 3, "name": "When an agent needs you", "item": "https://getflotilla.dev/docs/needs-you/"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Flotilla", "item": "https://getflotilla.dev/"}, {"@type": "ListItem", "position": 2, "name": "Docs", "item": "https://getflotilla.dev/docs/"}, {"@type": "ListItem", "position": 3, "name": "When a session needs you", "item": "https://getflotilla.dev/docs/needs-you/"}]}</script>
   <link rel="canonical" href="https://getflotilla.dev/docs/needs-you/" />
   <link rel="icon" type="image/png" href="/flotilla/icon.png" />
   <link rel="stylesheet" href="/legal.css" />
@@ -33,51 +33,51 @@
     <nav id="docs-nav" class="docs-nav" aria-label="Guides"></nav>
     <main>
       <p class="crumbs"><a href="/flotilla/docs/">Docs</a> / Everyday work</p>
-      <h1>When an agent needs you</h1>
-      <p class="lede">Agents work on their own until they need a decision. Flotilla makes sure you notice, and gets out of the way the rest of the time.</p>
+      <h1>When a session needs you</h1>
+      <p class="lede">Sessions work on their own until they need a decision. Flotilla makes sure you notice, and gets out of the way the rest of the time.</p>
 
       <h2 id="notice">How you'll know</h2>
-      <p>When an agent needs you, three things happen:</p>
+      <p>When a session needs you, three things happen:</p>
       <ul>
         <li>Its row in the sidebar turns red.</li>
         <li>Its pane flashes, if it's on screen.</li>
-        <li>You get a notification, unless you're already looking at that agent. Click it to jump straight there.</li>
+        <li>You get a notification, unless you're already looking at that session. Click it to jump straight there.</li>
       </ul>
       <p>Once you answer, the notification goes away by itself.</p>
 
       <h2 id="choose">Choosing your notifications</h2>
       <p>Pick what you hear about under <b>Notify me when</b> in Settings › Notifications:</p>
       <ul>
-        <li><strong>All agents finish</strong> (on to start with): once no agent is working or waiting on you. It names the agent that finished last and what it said.</li>
-        <li><strong>Each agent finishes</strong> (off to start with): every time an agent ends its turn, with the start of its last reply.</li>
-        <li><strong>An agent needs you</strong> (on): a question, a plan to approve or a permission prompt.</li>
-        <li><strong>A message arrives</strong> (on): an agent running <code>flotilla notify</code>, or a contact writing to you.</li>
+        <li><strong>All sessions finish</strong> (on to start with): once no session is working or waiting on you. It names the session that finished last and what it said.</li>
+        <li><strong>Each session finishes</strong> (off to start with): every time a session ends its turn, with the start of its last reply.</li>
+        <li><strong>A session needs you</strong> (on): a question, a plan to approve or a permission prompt.</li>
+        <li><strong>A message arrives</strong> (on): a session running <code>flotilla notify</code>, or a contact writing to you.</li>
       </ul>
       <p>Notifications about finished work only come while Flotilla isn't the app in front. When you're already looking at Flotilla, the sidebar tells you.</p>
-      <p>Flotilla Remote on your iPhone or iPad gets the same notifications as the Mac. To pick different ones for your phone, open Settings in Flotilla Remote, tap the server, then <b>Notifications</b>, and turn off <b>Same as the Server</b>. While it's on, a change you make there changes the Mac's too. While Flotilla Remote is open, it still tells you when an agent needs you, except the one on screen, and skips finished work, which its list already shows.</p>
+      <p>Flotilla Remote on your iPhone or iPad gets the same notifications as the Mac. To pick different ones for your phone, open Settings in Flotilla Remote, tap the server, then <b>Notifications</b>, and turn off <b>Same as the Server</b>. While it's on, a change you make there changes the Mac's too. While Flotilla Remote is open, it still tells you when a session needs you, except the one on screen, and skips finished work, which its list already shows.</p>
 
       <h2 id="sounds">Sounds</h2>
-      <p>Flotilla can play a sound when an agent finishes its turn, and a different one when it needs you, so you can tell them apart without looking. Pick them in Settings › Notifications. Both are off to start with: an agent that needs you just gets the usual notification chime.</p>
-      <p>Like notifications, sounds skip the agent you're looking at. If one agent is getting noisy, right-click its row in the sidebar (or use its pane's <b>…</b> menu) and choose <b>Mute Sounds</b>. That silences its notifications too.</p>
+      <p>Flotilla can play a sound when a session finishes its turn, and a different one when it needs you, so you can tell them apart without looking. Pick them in Settings › Notifications. Both are off to start with: a session that needs you just gets the usual notification chime.</p>
+      <p>Like notifications, sounds skip the session you're looking at. If one session is getting noisy, right-click its row in the sidebar (or use its pane's <b>…</b> menu) and choose <b>Mute Sounds</b>. That silences its notifications too.</p>
 
       <h2 id="answer">Answering</h2>
-      <p>Everything happens in the agent's own terminal, just as if you were running it yourself:</p>
+      <p>Everything happens in the session's own terminal, just as if you were running it yourself:</p>
       <ul>
         <li><strong>A question:</strong> type your answer and press <kbd>↩</kbd>.</li>
-        <li><strong>A plan to approve:</strong> read it, then accept it or tell the agent what to change.</li>
+        <li><strong>A plan to approve:</strong> read it, then accept it or tell the session what to change.</li>
         <li><strong>A permission prompt</strong>, like running a command or editing a file: pick an option in the prompt.</li>
       </ul>
-      <p>Then the agent gets back to work and its row turns green again.</p>
+      <p>Then the session gets back to work and its row turns green again.</p>
 
       <h2 id="habits">Good habits</h2>
       <ul>
-        <li>Let the sidebar do the watching. Work on something else, or with another agent, until a row turns red.</li>
-        <li>Jump between agents with <kbd>⌥[</kbd> and <kbd>⌥]</kbd>, or press <kbd>⌘O</kbd> and type part of an agent's name.</li>
-        <li>If the same permission prompt keeps coming up, you can let agents run that command without asking. See <a href="/flotilla/docs/fewer-interruptions/">Fewer interruptions</a>.</li>
+        <li>Let the sidebar do the watching. Work on something else, or with another session, until a row turns red.</li>
+        <li>Jump between sessions with <kbd>⌥[</kbd> and <kbd>⌥]</kbd>, or press <kbd>⌘O</kbd> and type part of a session's name.</li>
+        <li>If the same permission prompt keeps coming up, you can let sessions run that command without asking. See <a href="/flotilla/docs/fewer-interruptions/">Fewer interruptions</a>.</li>
       </ul>
 
-      <h2 id="talk">Telling an agent more</h2>
-      <p>You can type into an agent's pane at any time, even while it's working, to add details or change course. To point it at a specific spot in the code, select the code in the editor and choose <b>Ask Agent</b>. There's more on that in <a href="/flotilla/docs/reviewing/">Reviewing the work</a>.</p>
+      <h2 id="talk">Telling a session more</h2>
+      <p>You can type into a session's pane at any time, even while it's working, to add details or change course. To point it at a specific spot in the code, select the code in the editor and choose <b>Ask Session</b>. There's more on that in <a href="/flotilla/docs/reviewing/">Reviewing the work</a>.</p>
       <nav id="pager" class="pager" aria-label="Previous and next guide"></nav>
     </main>
   </div>

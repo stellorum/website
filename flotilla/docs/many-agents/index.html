@@ -3,18 +3,18 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Running many agents · Flotilla Docs</title>
-  <meta name="description" content="Choose where Flotilla agents work, fork sessions, and keep many agents fast with ready worktrees and sleep." />
+  <title>Running many sessions · Flotilla Docs</title>
+  <meta name="description" content="Choose where Flotilla sessions work, fork sessions, and keep many sessions fast with ready worktrees and sleep." />
   <meta property="og:site_name" content="Stellorum" />
-  <meta property="og:title" content="Running many agents · Flotilla Docs" />
-  <meta property="og:description" content="Choose where Flotilla agents work, fork sessions, and keep many agents fast with ready worktrees and sleep." />
+  <meta property="og:title" content="Running many sessions · Flotilla Docs" />
+  <meta property="og:description" content="Choose where Flotilla sessions work, fork sessions, and keep many sessions fast with ready worktrees and sleep." />
   <meta property="og:type" content="article" />
   <meta property="og:url" content="https://getflotilla.dev/docs/many-agents/" />
   <meta property="og:image" content="https://getflotilla.dev/og.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Flotilla", "item": "https://getflotilla.dev/"}, {"@type": "ListItem", "position": 2, "name": "Docs", "item": "https://getflotilla.dev/docs/"}, {"@type": "ListItem", "position": 3, "name": "Running many agents", "item": "https://getflotilla.dev/docs/many-agents/"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Flotilla", "item": "https://getflotilla.dev/"}, {"@type": "ListItem", "position": 2, "name": "Docs", "item": "https://getflotilla.dev/docs/"}, {"@type": "ListItem", "position": 3, "name": "Running many sessions", "item": "https://getflotilla.dev/docs/many-agents/"}]}</script>
   <link rel="canonical" href="https://getflotilla.dev/docs/many-agents/" />
   <link rel="icon" type="image/png" href="/flotilla/icon.png" />
   <link rel="stylesheet" href="/legal.css" />
@@ -33,53 +33,53 @@
     <nav id="docs-nav" class="docs-nav" aria-label="Guides"></nav>
     <main>
       <p class="crumbs"><a href="/flotilla/docs/">Docs</a> / Going further</p>
-      <h1>Running many agents</h1>
-      <p class="lede">Once a few agents feel natural, here's how to choose where each one works, try two approaches at once, and keep a big fleet light.</p>
+      <h1>Running many sessions</h1>
+      <p class="lede">Once a few sessions feel natural, here's how to choose where each one works, try two approaches at once, and keep a big fleet light.</p>
 
-      <h2 id="where">Choose where an agent works</h2>
-      <p>New agents start on a fresh branch from the latest main branch. That's right most of the time, but the New Agent sheet (<kbd>⌘N</kbd>) has other options under <b>From</b>:</p>
+      <h2 id="where">Choose where a session works</h2>
+      <p>New sessions start on a fresh branch from the latest main branch. That's right most of the time, but the New Session sheet (<kbd>⌘N</kbd>) has other options under <b>From</b>:</p>
       <ul>
         <li><strong>New branch from</strong> another branch, to build on work that isn't merged yet.</li>
         <li><strong>Work in</strong> an existing branch, to pick up where someone left off.</li>
-        <li><strong>Work in</strong> the main checkout, your own copy of the repo, when you want to see the agent's edits there directly.</li>
-        <li><strong>Work in</strong> another agent's checkout, to have a second agent help on the same branch.</li>
+        <li><strong>Work in</strong> the main checkout, your own copy of the repo, when you want to see the session's edits there directly.</li>
+        <li><strong>Work in</strong> another session's checkout, to have a second session help on the same branch.</li>
       </ul>
-      <p>If a project's agents should always use the main checkout, set that once under <b>New agents</b> in Edit Project.</p>
+      <p>If a project's sessions should always use the main checkout, set that once under <b>New sessions</b> in Edit Project.</p>
 
       <h2 id="fork">Try two approaches</h2>
-      <p>Not sure which way to go? Right-click an agent and choose <b>Fork Session…</b>. The fork starts with the whole conversation so far, in its own checkout, so you can send each one down a different path and keep the better result.</p>
+      <p>Not sure which way to go? Right-click a session and choose <b>Fork Session…</b>. The fork starts with the whole conversation so far, in its own checkout, so you can send each one down a different path and keep the better result.</p>
 
-      <h2 id="find">Find any agent</h2>
-      <p>With a dozen agents running, press <kbd>⌘O</kbd> and type. Flotilla finds agents by name, branch, pull request, task, a file they touched, or even something said in their conversation. Deleted agents show up too.</p>
-      <p>Holding <kbd>⌥</kbd> shows a number next to the first nine agents in the sidebar; <kbd>⌥1</kbd> to <kbd>⌥9</kbd> opens them. With the <a href="/flotilla/docs/commander/">commander</a> on, it's always <kbd>⌥1</kbd>.</p>
+      <h2 id="find">Find any session</h2>
+      <p>With a dozen sessions running, press <kbd>⌘O</kbd> and type. Flotilla finds sessions by name, branch, pull request, task, a file they touched, or even something said in their conversation. Deleted sessions show up too.</p>
+      <p>Holding <kbd>⌥</kbd> shows a number next to the first nine sessions in the sidebar; <kbd>⌥1</kbd> to <kbd>⌥9</kbd> opens them. With the <a href="/flotilla/docs/commander/">commander</a> on, it's always <kbd>⌥1</kbd>.</p>
 
-      <h2 id="ready">Start agents instantly <span class="badge">PRO</span></h2>
-      <p>Checking out a big repo takes a moment. In Edit Project, unfold <b>Ready worktrees, sleeping agents, environment, repo settings</b> and choose how many worktrees to keep ready. New agents then start in one straight away, and each deleted agent's worktree is replaced with a fresh one.</p>
-      <p>If every new worktree needs the same setup, like installing dependencies or copying a <code>.env</code> file, put it in the repo's settings and Flotilla does it before an agent arrives. See <a href="/flotilla/docs/repo-settings/">Repo settings</a>.</p>
+      <h2 id="ready">Start sessions instantly <span class="badge">PRO</span></h2>
+      <p>Checking out a big repo takes a moment. In Edit Project, unfold <b>Ready worktrees, sleeping sessions, environment, repo settings</b> and choose how many worktrees to keep ready. New sessions then start in one straight away, and each deleted session's worktree is replaced with a fresh one.</p>
+      <p>If every new worktree needs the same setup, like installing dependencies or copying a <code>.env</code> file, put it in the repo's settings and Flotilla does it before a session arrives. See <a href="/flotilla/docs/repo-settings/">Repo settings</a>.</p>
 
-      <h2 id="sleep">Let idle agents sleep <span class="badge">PRO</span></h2>
-      <p>An agent that's done and waiting still uses memory. Flotilla can put idle agents to sleep after a while (30 minutes, unless you change it in Settings › Agents). A sleeping agent keeps its last screen right where it was, with <b>Resume</b> over its last rows, and if you resize the pane the screen is cut at the edge instead of redrawn. Press <kbd>↩</kbd> in its pane or click <b>Resume</b> and it carries on with its conversation. An agent with a command still running in the background, like a build or a dev server, stays awake until it finishes.</p>
-      <p>You can change this for a project in Edit Project, or for a single agent by right-clicking it and choosing <b>Sleep When Idle</b> or <b>Sleep Now</b>. When your Mac runs low on memory, Flotilla puts idle agents to sleep sooner.</p>
-      <p>An agent that isn't in any pane goes to sleep after 5 idle minutes, whatever the setting, unless you turned off <b>Sleep When Idle</b> for it. Closing a pane with <kbd>⌥W</kbd> stops its agent right away if it's idle and leaves it running if it's working; <kbd>⌥⇧W</kbd> stops it either way. Opening it again picks the conversation back up.</p>
+      <h2 id="sleep">Let idle sessions sleep <span class="badge">PRO</span></h2>
+      <p>A session that's done and waiting still uses memory. Flotilla can put idle sessions to sleep after a while (30 minutes, unless you change it in Settings › Sessions). A sleeping session keeps its last screen right where it was, with <b>Resume</b> over its last rows, and if you resize the pane the screen is cut at the edge instead of redrawn. Press <kbd>↩</kbd> in its pane or click <b>Resume</b> and it carries on with its conversation. A session with a command still running in the background, like a build or a dev server, stays awake until it finishes.</p>
+      <p>You can change this for a project in Edit Project, or for a single session by right-clicking it and choosing <b>Sleep When Idle</b> or <b>Sleep Now</b>. When your Mac runs low on memory, Flotilla puts idle sessions to sleep sooner.</p>
+      <p>A session that isn't in any pane goes to sleep after 5 idle minutes, whatever the setting, unless you turned off <b>Sleep When Idle</b> for it. Closing a pane with <kbd>⌥W</kbd> stops its session right away if it's idle and leaves it running if it's working; <kbd>⌥⇧W</kbd> stops it either way. Opening it again picks the conversation back up.</p>
 
-      <h2 id="environment">Give a project's agents environment variables</h2>
-      <p>If a project's agents need a token, a region or any other setting in their environment, add it in Edit Project under <b>Ready worktrees, sleeping agents, environment, repo settings</b>, one <code>KEY=value</code> per line. Agents and their terminal tabs get them the next time they start.</p>
-      <p>The values are kept unencrypted in Flotilla's data on your Mac, and the agents can read them, so only add secrets you're happy for an agent to use.</p>
+      <h2 id="environment">Give a project's sessions environment variables</h2>
+      <p>If a project's sessions need a token, a region or any other setting in their environment, add it in Edit Project under <b>Ready worktrees, sleeping sessions, environment, repo settings</b>, one <code>KEY=value</code> per line. Sessions and their terminal tabs get them the next time they start.</p>
+      <p>The values are kept unencrypted in Flotilla's data on your Mac, and the sessions can read them, so only add secrets you're happy for a session to use.</p>
 
-      <h2 id="persist">Keep agents running when you quit <span class="badge">PRO</span></h2>
-      <p>Turn on <b>Keep agents running across restarts</b> in Settings › Agents, and agents carry on in the background when you quit, update or restart Flotilla. Open it again and every pane is right where you left it.</p>
-      <p>Without it, quitting stops the agents. Their conversations are saved, and each one resumes when you open it next time.</p>
-      <p>Whichever way an agent stops (you stop or delete it, it crashes, or Flotilla quits with it), anything it started that's still running, like a dev server or a watcher, is stopped with it. The sidebar's footer says what was stopped. Apps it opened, like Docker or a simulator, keep running.</p>
+      <h2 id="persist">Keep sessions running when you quit <span class="badge">PRO</span></h2>
+      <p>Turn on <b>Keep sessions running across restarts</b> in Settings › Sessions, and sessions carry on in the background when you quit, update or restart Flotilla. Open it again and every pane is right where you left it.</p>
+      <p>Without it, quitting stops the sessions. Their conversations are saved, and each one resumes when you open it next time.</p>
+      <p>Whichever way a session stops (you stop or delete it, it crashes, or Flotilla quits with it), anything it started that's still running, like a dev server or a watcher, is stopped with it. The sidebar's footer says what was stopped. Apps it opened, like Docker or a simulator, keep running.</p>
 
       <h2 id="background">Run Flotilla on a Mac with no one at it</h2>
-      <p>To keep agents going on a Mac you aren't sitting at, like a Mac mini you reach with Flotilla Remote, turn on <b>Run in the background</b> in Settings › Agents. Flotilla then opens when you log in, without a window, keeps running when you close its windows, and opens again if it quits unexpectedly. Your agents and Remote keep working the whole time. Click Flotilla in the Dock to bring a window back, and quit it as usual when you want it to stop.</p>
-      <p>A message to an agent that isn't running, from your phone or another agent, starts it in the background instead of in a pane. If macOS asks, allow Flotilla in System Settings › General › Login Items. For agents that survive a restart of Flotilla too, also turn on <b>Keep agents running across restarts</b>.</p>
-      <p>To keep that Mac up to date too, turn on <b>Install updates when idle</b> in Settings › General, or run <code>flotilla settings set general.install-updates-when-idle on</code> over SSH. Flotilla then installs each update once every agent has been idle and nobody has used the Mac for 10 minutes, with no window or click needed. <a href="/flotilla/docs/server/">Run Flotilla on a server</a> has the rest.</p>
-      <p>Before you leave that Mac, allow what your agents will need in <a href="/flotilla/docs/install/#permissions">Settings › Setup › Permissions</a>. A macOS permission dialog can only be answered at the Mac, so one that comes up while you're away holds the agent until you're back.</p>
+      <p>To keep sessions going on a Mac you aren't sitting at, like a Mac mini you reach with Flotilla Remote, turn on <b>Run in the background</b> in Settings › Sessions. Flotilla then opens when you log in, without a window, keeps running when you close its windows, and opens again if it quits unexpectedly. Your sessions and Remote keep working the whole time. Click Flotilla in the Dock to bring a window back, and quit it as usual when you want it to stop.</p>
+      <p>A message to a session that isn't running, from your phone or another session, starts it in the background instead of in a pane. If macOS asks, allow Flotilla in System Settings › General › Login Items. For sessions that survive a restart of Flotilla too, also turn on <b>Keep sessions running across restarts</b>.</p>
+      <p>To keep that Mac up to date too, turn on <b>Install updates when idle</b> in Settings › General, or run <code>flotilla settings set general.install-updates-when-idle on</code> over SSH. Flotilla then installs each update once every session has been idle and nobody has used the Mac for 10 minutes, with no window or click needed. <a href="/flotilla/docs/server/">Run Flotilla on a server</a> has the rest.</p>
+      <p>Before you leave that Mac, allow what your sessions will need in <a href="/flotilla/docs/install/#permissions">Settings › Setup › Permissions</a>. A macOS permission dialog can only be answered at the Mac, so one that comes up while you're away holds the session until you're back.</p>
       <p>No screen on that Mac, only SSH? <a href="/flotilla/docs/server/">Run Flotilla on a server</a> sets it all up from the terminal.</p>
 
       <h2 id="repos">Projects with several repos <span class="badge">PRO</span></h2>
-      <p>If your work spans repositories, like an app and its API, add them all to one project. Each agent gets a checkout of every repo and starts in the first one. Adding a repo tells Claude Code you trust it, so its agents don't ask each time they start.</p>
+      <p>If your work spans repositories, like an app and its API, add them all to one project. Each session gets a checkout of every repo and starts in the first one. Adding a repo tells Claude Code you trust it, so its sessions don't ask each time they start.</p>
       <nav id="pager" class="pager" aria-label="Previous and next guide"></nav>
     </main>
   </div>

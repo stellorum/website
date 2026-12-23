@@ -4,10 +4,10 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Fewer interruptions · Flotilla Docs</title>
-  <meta name="description" content="Let Flotilla agents run trusted commands without asking, keep your Mac awake, and give every agent your instructions." />
+  <meta name="description" content="Let Flotilla sessions run trusted commands without asking, keep your Mac awake, and give every session your instructions." />
   <meta property="og:site_name" content="Stellorum" />
   <meta property="og:title" content="Fewer interruptions · Flotilla Docs" />
-  <meta property="og:description" content="Let Flotilla agents run trusted commands without asking, keep your Mac awake, and give every agent your instructions." />
+  <meta property="og:description" content="Let Flotilla sessions run trusted commands without asking, keep your Mac awake, and give every session your instructions." />
   <meta property="og:type" content="article" />
   <meta property="og:url" content="https://getflotilla.dev/docs/fewer-interruptions/" />
   <meta property="og:image" content="https://getflotilla.dev/og.png" />
@@ -37,7 +37,7 @@
       <p class="lede">Most permission prompts are for the same handful of commands. Tell Flotilla which ones you trust and spend your attention where it matters.</p>
 
       <h2 id="rules">Always allow the commands you trust <span class="badge">PRO</span></h2>
-      <p>Go to Settings › Permissions and add a rule under <b>Always Allowed</b> for each thing agents may do without asking. Rules are written the way Claude Code writes them:</p>
+      <p>Go to Settings › Permissions and add a rule under <b>Always Allowed</b> for each thing sessions may do without asking. Rules are written the way Claude Code writes them:</p>
       <table>
         <tbody>
           <tr><td><code>Bash(npm test)</code></td><td>Run the tests.</td></tr>
@@ -46,25 +46,25 @@
           <tr><td><code>WebSearch</code></td><td>Search the web.</td></tr>
         </tbody>
       </table>
-      <p>When an agent asks to do something on the list, Flotilla answers for you and the agent keeps going. Everything else still asks. Rules apply to every Claude Code and Codex agent.</p>
-      <p>A command that chains several together, with pipes, loops like <code>for</code> and <code>while</code>, <code>if</code>, or <code>$(...)</code>, runs without asking when every command inside it is on the list. A rule for <code>curl</code> also covers <code>xargs curl</code>, and a rule for <code>python3</code> also covers the full path, like <code>/opt/homebrew/bin/python3</code> or <code>/usr/bin/python3</code>. Agents are told your list, so they write commands in a form it covers.</p>
-      <p>Claude Code agents keep their scratchpad and other temporary files in your repo's <code>.flotilla/tmp</code> folder rather than the system's temp folder, so they can use them without asking. Like everything else in <code>.flotilla</code>, it stays out of git.</p>
+      <p>When a session asks to do something on the list, Flotilla answers for you and the session keeps going. Everything else still asks. Rules apply to every Claude Code and Codex session.</p>
+      <p>A command that chains several together, with pipes, loops like <code>for</code> and <code>while</code>, <code>if</code>, or <code>$(...)</code>, runs without asking when every command inside it is on the list. A rule for <code>curl</code> also covers <code>xargs curl</code>, and a rule for <code>python3</code> also covers the full path, like <code>/opt/homebrew/bin/python3</code> or <code>/usr/bin/python3</code>. Sessions are told your list, so they write commands in a form it covers.</p>
+      <p>Claude Code sessions keep their scratchpad and other temporary files in your repo's <code>.flotilla/tmp</code> folder rather than the system's temp folder, so they can use them without asking. Like everything else in <code>.flotilla</code>, it stays out of git.</p>
       <div class="tip"><p>Start small. Add a rule the third time you find yourself approving the same thing.</p></div>
 
-      <h2 id="auto">Auto-approve one agent <span class="badge">PRO</span></h2>
-      <p>For a task you trust completely, you can let one agent approve every one of its own requests. First allow it at the bottom of Settings › Permissions (you'll be asked to confirm that you understand the risk). Then right-click the agent and choose <b>Auto-Approve Permission Requests</b>. Agents it starts with <code>flotilla new</code> auto-approve too, on this Mac or on another one that allows it, so they don't stop at a request nobody is there to answer.</p>
-      <p>A shield shows on its row and pane while it's on. Click the shield to turn it off. In <a href="../remote/">Flotilla Remote</a>, the shield shows beside the agent's name, and the same choice is in the agent's actions: touch and hold it in the list, or tap ⋯ in its conversation.</p>
-      <div class="note"><p>An auto-approving agent can run any command and change any file it can reach. Use it for work you'd be happy to let run unattended, and keep an eye on it.</p></div>
+      <h2 id="auto">Auto-approve one session <span class="badge">PRO</span></h2>
+      <p>For a task you trust completely, you can let one session approve every one of its own requests. First allow it at the bottom of Settings › Permissions (you'll be asked to confirm that you understand the risk). Then right-click the session and choose <b>Auto-Approve Permission Requests</b>. Sessions it starts with <code>flotilla new</code> auto-approve too, on this Mac or on another one that allows it, so they don't stop at a request nobody is there to answer.</p>
+      <p>A shield shows on its row and pane while it's on. Click the shield to turn it off. In <a href="../remote/">Flotilla Remote</a>, the shield shows beside the session's name, and the same choice is in the session's actions: touch and hold it in the list, or tap ⋯ in its conversation.</p>
+      <div class="note"><p>An auto-approving session can run any command and change any file it can reach. Use it for work you'd be happy to let run unattended, and keep an eye on it.</p></div>
 
-      <h2 id="awake">Walk away while agents work <span class="badge">PRO</span></h2>
-      <p>Flotilla keeps your Mac from sleeping while any agent is working, so you can step away from a long task. In Settings › Agents you can also keep the display on, and choose what happens on battery: stay awake, stay awake for an hour, or let the Mac sleep.</p>
-      <p>The cup in the sidebar's footer shows when it's keeping your Mac awake, and which agents are working.</p>
+      <h2 id="awake">Walk away while sessions work <span class="badge">PRO</span></h2>
+      <p>Flotilla keeps your Mac from sleeping while any session is working, so you can step away from a long task. In Settings › Sessions you can also keep the display on, and choose what happens on battery: stay awake, stay awake for an hour, or let the Mac sleep.</p>
+      <p>The cup in the sidebar's footer shows when it's keeping your Mac awake, and which sessions are working.</p>
 
-      <h2 id="prompt">Tell every agent once <span class="badge">PRO</span></h2>
-      <p>Have instructions you give every agent, like "use pnpm, not npm" or "write tests first"? Put them under <b>System Prompt</b> in Settings › Agents and they're added to every Claude Code and Codex agent's instructions.</p>
+      <h2 id="prompt">Tell every session once <span class="badge">PRO</span></h2>
+      <p>Have instructions you give every session, like "use pnpm, not npm" or "write tests first"? Put them under <b>System Prompt</b> in Settings › Sessions and they're added to every Claude Code and Codex session's instructions.</p>
 
       <h2 id="updates">Claude Code updates</h2>
-      <p>When Claude Code updates itself, agents still on the old version show an <b>Update</b> button in their pane's header. Click it to restart the agent on the new version; its conversation carries on. To have idle agents do this on their own, turn on <b>Restart idle agents onto Claude Code updates</b> in Settings › Agents.</p>
+      <p>When Claude Code updates itself, sessions still on the old version show an <b>Update</b> button in their pane's header. Click it to restart the session on the new version; its conversation carries on. To have idle sessions do this on their own, turn on <b>Restart idle sessions onto Claude Code updates</b> in Settings › Sessions.</p>
       <nav id="pager" class="pager" aria-label="Previous and next guide"></nav>
     </main>
   </div>
