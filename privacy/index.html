@@ -29,9 +29,9 @@
 
   <main>
     <h1>Privacy Policy</h1>
-    <p class="updated">Effective December 13, 2026</p>
+    <p class="updated">Effective December 22, 2026</p>
 
-    <div class="summary"><p>In short: your code, projects and agent conversations stay on your Mac, and what Flotilla Remote shows on your phone travels end-to-end encrypted, so we can't read it. We only keep what an account needs (an email address or Apple sign-in ID, and your plan), Paddle handles payments, and the app can send crash reports and usage analytics to Sentry and TelemetryDeck that aren't linked to you and contain nothing about your work. In the EEA, the UK and Switzerland it asks first; elsewhere it's on until you turn it off. We don't sell or share your data for advertising, and you can ask us to see or delete it at any time.</p></div>
+    <div class="summary"><p>In short: your code, projects and agent conversations stay on your Mac, and what Flotilla Remote shows on your phone travels end-to-end encrypted, so we can't read it. We only keep what an account needs (an email address or Apple sign-in ID, and your plan), Polar handles payments, and the app can send crash reports and usage analytics to Sentry and TelemetryDeck that aren't linked to you and contain nothing about your work. In the EEA, the UK and Switzerland it asks first; elsewhere it's on until you turn it off. We don't sell or share your data for advertising, and you can ask us to see or delete it at any time.</p></div>
 
     <h2>Who we are</h2>
     <p>Stellorum LLC, a California company in the United States, makes Flotilla and runs stellorum.com. We're the controller of the personal data described here. Reach us at <a href="mailto:hello@stellorum.com">hello@stellorum.com</a> about anything in this policy.</p>
@@ -43,7 +43,7 @@
     <ul>
       <li><strong>Your account.</strong> If you sign in, our billing server stores an account ID, your email address, and, with Sign in with Apple, the identifier Apple gives us (the email may be an Apple private relay address). We use it to sign you in and unlock Pro. Legal basis: performing our contract with you.</li>
       <li><strong>Sign-in links.</strong> When you sign in by email, we send a one-time link to your address. Links expire after 15 minutes. Legal basis: contract.</li>
-      <li><strong>Your subscription.</strong> We store your Paddle customer ID and, for each subscription, its ID, product, plan, status, renewal date and any scheduled cancellation, so the app knows what you've paid for. Legal basis: contract.</li>
+      <li><strong>Your subscription.</strong> We store your Polar customer ID and, for each subscription, its ID, product, plan, status, renewal date and any scheduled cancellation, so the app knows what you've paid for. Legal basis: contract.</li>
       <li><strong>Sessions.</strong> Signing in creates a session token. We store only a one-way hash of it, with when it was created and last used, and delete it when you sign out. Legal basis: contract.</li>
       <li><strong>Crash reports and usage analytics.</strong> Described in detail below. Legal basis: your consent in the EEA, the UK and Switzerland, and elsewhere our legitimate interest in keeping Flotilla working and improving it.</li>
       <li><strong>Messages you send us.</strong> If you email us, we keep the conversation to answer you and handle requests such as refunds. Legal basis: contract, or our legitimate interest in supporting users.</li>
@@ -51,7 +51,7 @@
     <p>You don't have to create an account; Flotilla's free features work without one. Pro needs an account, since that's how the app knows you've subscribed. We don't make decisions about you by automated means that have legal or similarly significant effects.</p>
 
     <h2>Payments</h2>
-    <p>Paddle.com is the Merchant of Record for our orders. Paddle collects your payment details, billing address and tax information and handles them as an independent controller under its own <a href="https://www.paddle.com/legal/privacy">privacy policy</a>, including keeping the records tax law requires. We never see your full card number. The checkout page at billing.tinypenguin.com loads Paddle's checkout, which may use cookies or similar technology for payments and fraud prevention.</p>
+    <p>Polar (Polar Software, Inc.) is the Merchant of Record for our orders. Polar collects your payment details, billing address and tax information and handles them as an independent controller under its own <a href="https://polar.sh/legal/privacy-policy">privacy policy</a>, including keeping the records tax law requires. We never see your full card number. Checkout happens on Polar's checkout page, which may use cookies or similar technology for payments and fraud prevention.</p>
 
     <h2>Crash reports and usage analytics (Sentry and TelemetryDeck)</h2>
     <p>Flotilla uses <a href="https://sentry.io">Sentry</a>, run by Functional Software, Inc. in the United States, for crash reporting and usage analytics. Sentry processes this data for us under its <a href="https://sentry.io/privacy/">privacy policy</a>. If your Mac's region is in the EEA, the UK or Switzerland, Flotilla asks before sending anything, and sends nothing unless you agree. Elsewhere it's on by default in released versions of Flotilla. Either way you can change it at any time in Settings with "Send crash reports and usage data", and sending stops as soon as you turn it off.</p>
@@ -67,9 +67,9 @@
     <p>We use this only to find and fix crashes and bugs and to learn which features people use. We don't combine it with your account, use it for advertising or sell it. You can withdraw consent or object at any time by turning it off.</p>
 
     <h2>Flotilla Remote and the relay</h2>
-    <p>Flotilla Remote, our iPhone and iPad app, shows and steers the agents on your Mac. It has no account. The app and your Mac, and Flotilla and the people you pair with in it, exchange messages through our relay, which runs on Cloudflare. Each message is end-to-end encrypted with keys that never leave your devices, so the relay can pass it on but can't read it. It keeps a message only until the device it's for collects it or it expires, and it keeps each device's public keys and the list of devices paired with it so it can deliver them.</p>
+    <p>Flotilla Remote, our iPhone and iPad app, shows and steers the agents on your Mac. Signing in to your Flotilla account in it is optional: it uses the same account described above, and lets the app reach the Macs signed in to that account without pairing. The app and your Mac, and Flotilla and the people you pair with in it, exchange messages through our relay, which runs on Cloudflare. Each message is end-to-end encrypted with keys that never leave your devices, so the relay can pass it on but can't read it. It keeps a message only until the device it's for collects it or it expires, and it keeps each device's public keys and the list of devices paired with it so it can deliver them.</p>
     <p>For notifications, the relay keeps your phone's Apple push token and hands Apple each notification still encrypted; the app opens it on your phone. Dictation and voice mode recognize your speech on your iPhone or iPad, and Face ID is handled by iOS; neither reaches us.</p>
-    <p>Flotilla Remote sends crash and freeze reports to Sentry the same way the Mac app does (see above), with the same choice in its Settings. If you tap Send Log to the Developers, it sends a log of when it connected and how long requests took, with your note, never what you or your agents wrote.</p>
+    <p>Flotilla Remote sends crash and freeze reports to Sentry the same way the Mac app does (see above). With the same switch, Send Crash Reports and Usage in its Settings, it also tells TelemetryDeck each time the app is opened and the first time in a session you use one of a few features (sending a message, starting an agent, voice mode, the terminal, scheduled tasks, starring, updating a server, pairing, opening a notification and the demo), with device details such as the model, system version and app version. TelemetryDeck counts devices by an ID the app hashes before sending, which TelemetryDeck hashes again. It never gets what you or your agents write, or the names of your servers, projects or agents. If you tap Send Log to the Developers, it sends a log of when it connected and how long requests took, with your note, never what you or your agents wrote.</p>
 
     <h2>Updates</h2>
     <p>Flotilla checks for and downloads updates from GitHub, where our releases are hosted. Like any download, GitHub sees your IP address when that happens.</p>
@@ -88,8 +88,8 @@
       <li><strong>Cloudflare</strong> hosts our billing server and its database and the relay, and counts visits to this website (service provider).</li>
       <li><strong>Resend</strong> delivers sign-in emails (service provider).</li>
       <li><strong>Sentry</strong> receives crash reports and usage analytics (service provider).</li>
-      <li><strong>TelemetryDeck</strong> receives the daily usage note and Pro screen counts (service provider).</li>
-      <li><strong>Paddle</strong> sells and bills subscriptions as Merchant of Record (independent controller).</li>
+      <li><strong>TelemetryDeck</strong> receives the daily usage note and Pro screen counts, and Flotilla Remote's app opens and features used (service provider).</li>
+      <li><strong>Polar</strong> sells and bills subscriptions as Merchant of Record (independent controller).</li>
       <li><strong>Apple</strong> provides Sign in with Apple, if you use it, and delivers Flotilla Remote's notifications (independent controller).</li>
       <li><strong>GitHub</strong> hosts this website and Flotilla's downloads (independent controller).</li>
     </ul>
@@ -121,11 +121,11 @@
     <p>Email <a href="mailto:hello@stellorum.com">hello@stellorum.com</a> from the address on your account so we can confirm it's you. We answer within 30 days (one month under the GDPR). You won't be treated differently for exercising these rights. If you're in the EEA or UK and think we've mishandled your data, you can also complain to your local data protection authority.</p>
 
     <h2>California residents</h2>
-    <p>This section adds the notice California law asks for. In the past 12 months we've collected these categories of personal information, from you, your device, Apple and Paddle, for the purposes described above:</p>
+    <p>This section adds the notice California law asks for. In the past 12 months we've collected these categories of personal information, from you, your device, Apple and Polar, for the purposes described above:</p>
     <ul>
-      <li><strong>Identifiers:</strong> email address, account ID, Apple sign-in identifier, Paddle customer ID, Flotilla install ID and IP address (Sentry doesn't store the IP address).</li>
+      <li><strong>Identifiers:</strong> email address, account ID, Apple sign-in identifier, Polar customer ID, Flotilla install ID and IP address (Sentry doesn't store the IP address).</li>
       <li><strong>Commercial information:</strong> your plan and subscription history.</li>
-      <li><strong>Internet or other electronic network activity:</strong> crash reports, error reports and usage metrics from Flotilla.</li>
+      <li><strong>Internet or other electronic network activity:</strong> crash reports, error reports and usage metrics from Flotilla and Flotilla Remote.</li>
     </ul>
     <p>We disclose these only to the providers listed above, for business purposes. We don't sell or share personal information, haven't in the past 12 months, don't knowingly sell or share data of anyone under 16, and don't collect sensitive personal information. You have the right to know, delete and correct your personal information and to not be discriminated against for using these rights. You can use them yourself by email, or through an authorized agent with your signed permission; we'll verify the request against your account email. We don't share personal information with third parties for their direct marketing.</p>
 
