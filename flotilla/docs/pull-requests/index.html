@@ -64,6 +64,7 @@
 
       <h2 id="done">Done with a session?</h2>
       <p>Once its work is merged, delete the session: press <kbd>⌥Q</kbd>, or right-click its row and choose <b>Delete Session</b>. That stops it and removes its checkout. Its branch stays.</p>
+      <p>A session that has finished everything you asked, with nothing left to wait on, tells you so: a <b>Delete Session</b> button with a green checkmark shows first in the row of pull requests under its pane, and first in the row over the message box in Flotilla Remote. Click it to delete the session; you see what the session says it did first. The button goes away as soon as you send the session anything new. Sessions you keep around, like a coordinator, never show it.</p>
       <p>Before deleting, Flotilla checks that nothing would be lost. If the session is mid-task or has changes that aren't committed or pushed, it tells you exactly what, and you can still choose <b>Delete Anyway</b>. An open pull request doesn't stop a delete: it stays open on GitHub with everything already pushed to it. The same goes for deleting a session from Flotilla Remote, which only deletes when nothing would be lost.</p>
       <p>To clear out a whole batch at once, press <kbd>⌥⇧Q</kbd> (<b>Delete All Completed Sessions</b>). It deletes every session whose pull requests are merged or closed and that has nothing left to lose, and leaves the rest alone.</p>
 
