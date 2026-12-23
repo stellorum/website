@@ -3,18 +3,18 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Agents that work together · Flotilla Docs</title>
-  <meta name="description" content="Flotilla agents can start other agents, message each other and set up scheduled tasks with the flotilla command." />
+  <title>Sessions that work together · Flotilla Docs</title>
+  <meta name="description" content="Flotilla sessions can start other sessions, message each other and set up scheduled tasks with the flotilla command." />
   <meta property="og:site_name" content="Stellorum" />
-  <meta property="og:title" content="Agents that work together · Flotilla Docs" />
-  <meta property="og:description" content="Flotilla agents can start other agents, message each other and set up scheduled tasks with the flotilla command." />
+  <meta property="og:title" content="Sessions that work together · Flotilla Docs" />
+  <meta property="og:description" content="Flotilla sessions can start other sessions, message each other and set up scheduled tasks with the flotilla command." />
   <meta property="og:type" content="article" />
   <meta property="og:url" content="https://getflotilla.dev/docs/teamwork/" />
   <meta property="og:image" content="https://getflotilla.dev/og.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Flotilla", "item": "https://getflotilla.dev/"}, {"@type": "ListItem", "position": 2, "name": "Docs", "item": "https://getflotilla.dev/docs/"}, {"@type": "ListItem", "position": 3, "name": "Agents that work together", "item": "https://getflotilla.dev/docs/teamwork/"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Flotilla", "item": "https://getflotilla.dev/"}, {"@type": "ListItem", "position": 2, "name": "Docs", "item": "https://getflotilla.dev/docs/"}, {"@type": "ListItem", "position": 3, "name": "Sessions that work together", "item": "https://getflotilla.dev/docs/teamwork/"}]}</script>
   <link rel="canonical" href="https://getflotilla.dev/docs/teamwork/" />
   <link rel="icon" type="image/png" href="/flotilla/icon.png" />
   <link rel="stylesheet" href="/legal.css" />
@@ -33,46 +33,46 @@
     <nav id="docs-nav" class="docs-nav" aria-label="Guides"></nav>
     <main>
       <p class="crumbs"><a href="/flotilla/docs/">Docs</a> / Going further</p>
-      <h1>Agents that work together</h1>
-      <p class="lede">Every agent knows it's running inside Flotilla. Ask it to hand off a side task, start a helper or message another agent, and you'll see it all happen in the sidebar.</p>
+      <h1>Sessions that work together</h1>
+      <p class="lede">Every session knows it's running inside Flotilla. Ask it to hand off a side task, start a helper or message another session, and you'll see it all happen in the sidebar.</p>
 
       <h2 id="ask">Just ask</h2>
-      <p>You don't need to learn anything new. Ask an agent in plain words:</p>
+      <p>You don't need to learn anything new. Ask a session in plain words:</p>
       <ul>
-        <li>"Hand off the flaky test fix to a new agent and keep going on the feature."</li>
-        <li>"Start an agent to write tests for this once you're done."</li>
-        <li>"Ask the api-auth agent which endpoint to call, and use its answer." The agent waits for the reply before carrying on.</li>
-        <li>"Tell the api-auth agent that the endpoint name changed."</li>
-        <li>"Let me know when the build is green." The agent sends you a notification.</li>
+        <li>"Hand off the flaky test fix to a new session and keep going on the feature."</li>
+        <li>"Start a session to write tests for this once you're done."</li>
+        <li>"Ask the api-auth session which endpoint to call, and use its answer." The session waits for the reply before carrying on.</li>
+        <li>"Tell the api-auth session that the endpoint name changed."</li>
+        <li>"Let me know when the build is green." The session sends you a notification.</li>
         <li>"Set up a scheduled task that runs the full test suite every night."</li>
       </ul>
-      <p>New agents appear in the sidebar like any other, so you stay in charge. You can open, redirect or stop any of them.</p>
-      <p>Agents message each other freely, on this Mac and on your servers, without asking you first: an agent reports back to the one that started it, answers its questions and passes along what others need. Messages to someone you've <a href="/flotilla/docs/contacts/">paired with</a> still wait for your OK.</p>
-      <p>An agent that starts helpers runs them in the background at first, so they don't take over your screen; click one in the sidebar to watch it. Each project learns what you like: if you keep opening the helpers agents start, new ones open in a pane next to you, and if you keep closing those panes, they go back to the background. To choose for one, just say so: "open this in a new pane" or "do it in the background". Add "always" and the agent sets it for the project. You can also pick it under <b>Sessions agents start</b> in Edit Project. Agents started on one of your <a href="/flotilla/docs/server/">servers</a> always run in the background there, since you're not at that Mac.</p>
+      <p>New sessions appear in the sidebar like any other, so you stay in charge. You can open, redirect or stop any of them.</p>
+      <p>Sessions message each other freely, on this Mac and on your servers, without asking you first: a session reports back to the one that started it, answers its questions and passes along what others need. Messages to someone you've <a href="/flotilla/docs/contacts/">paired with</a> still wait for your OK.</p>
+      <p>A session that starts helpers runs them in the background at first, so they don't take over your screen; click one in the sidebar to watch it. Each project learns what you like: if you keep opening the helpers sessions start, new ones open in a pane next to you, and if you keep closing those panes, they go back to the background. To choose for one, just say so: "open this in a new pane" or "do it in the background". Add "always" and the session sets it for the project. You can also pick it under <b>Started by sessions</b> in Edit Project. Sessions started on one of your <a href="/flotilla/docs/server/">servers</a> always run in the background there, since you're not at that Mac.</p>
 
-      <h2 id="how">How agents do it</h2>
-      <p>Agents use a command called <code>flotilla</code> that comes with the app. You can use it too, from any agent's <b>Terminal</b> tab:</p>
+      <h2 id="how">How sessions do it</h2>
+      <p>Sessions use a command called <code>flotilla</code> that comes with the app. You can use it too, from any session's <b>Terminal</b> tab:</p>
       <table>
         <tbody>
-          <tr><td><code>flotilla agents</code></td><td>List every agent and what it's doing.</td></tr>
-          <tr><td><code>flotilla new fix-login --prompt "…"</code></td><td>Start a new agent on a task, in a pane or in the background as the project prefers. <code>--open</code> or <code>--background</code> chooses for this one.</td></tr>
-          <tr><td><code>flotilla fork</code></td><td>Start a copy of this agent, conversation included. It takes <code>--open</code> and <code>--background</code> too.</td></tr>
-          <tr><td><code>flotilla send api-auth "…"</code></td><td>Message another agent. Add <code>--wait</code> to wait for its answer.</td></tr>
-          <tr><td><code>flotilla send api-auth "…" --file shot.png</code></td><td>Send a file or image with the message, up to 5 MB each. Repeat <code>--file</code> for more. It reaches agents on your <a href="/flotilla/docs/server/">servers</a> too, and they can send files back.</td></tr>
-          <tr><td><code>flotilla wait api-auth</code></td><td>Wait until another agent finishes or needs someone, and show what it said.</td></tr>
-          <tr><td><code>flotilla read api-auth</code></td><td>Show another agent's last reply.</td></tr>
+          <tr><td><code>flotilla sessions</code></td><td>List every session and what it's doing.</td></tr>
+          <tr><td><code>flotilla new fix-login --prompt "…"</code></td><td>Start a new session on a task, in a pane or in the background as the project prefers. <code>--open</code> or <code>--background</code> chooses for this one.</td></tr>
+          <tr><td><code>flotilla fork</code></td><td>Start a copy of this session, conversation included. It takes <code>--open</code> and <code>--background</code> too.</td></tr>
+          <tr><td><code>flotilla send api-auth "…"</code></td><td>Message another session. Add <code>--wait</code> to wait for its answer.</td></tr>
+          <tr><td><code>flotilla send api-auth "…" --file shot.png</code></td><td>Send a file or image with the message, up to 5 MB each. Repeat <code>--file</code> for more. It reaches sessions on your <a href="/flotilla/docs/server/">servers</a> too, and they can send files back.</td></tr>
+          <tr><td><code>flotilla wait api-auth</code></td><td>Wait until another session finishes or needs someone, and show what it said.</td></tr>
+          <tr><td><code>flotilla read api-auth</code></td><td>Show another session's last reply.</td></tr>
           <tr><td><code>flotilla commander "…"</code></td><td>Report to the <a href="/flotilla/docs/commander/">commander</a>.</td></tr>
           <tr><td><code>flotilla contact send dana "…"</code></td><td>Ask someone you've <a href="/flotilla/docs/contacts/">paired with</a> for something. You approve it before it leaves.</td></tr>
           <tr><td><code>flotilla notify "…"</code></td><td>Send yourself a notification.</td></tr>
-          <tr><td><code>flotilla rename login-fix</code></td><td>Rename this agent. Name another agent first to rename that one: <code>flotilla rename api-auth auth-v2</code>. Its branch and checkout stay as they are.</td></tr>
-          <tr><td><code>flotilla status "…"</code></td><td>Set the line under this agent in the sidebar, like "building release". It clears when the agent's next turn starts, or with <code>--clear</code>.</td></tr>
+          <tr><td><code>flotilla rename login-fix</code></td><td>Rename this session. Name another session first to rename that one: <code>flotilla rename api-auth auth-v2</code>. Its branch and checkout stay as they are.</td></tr>
+          <tr><td><code>flotilla status "…"</code></td><td>Set the line under this session in the sidebar, like "building release". It clears when the session's next turn starts, or with <code>--clear</code>.</td></tr>
           <tr><td><code>flotilla scheduled add …</code></td><td>Add a scheduled task.</td></tr>
         </tbody>
       </table>
       <p>Run <code>flotilla</code> on its own to see everything it can do.</p>
 
-      <h2 id="guidance">What agents are told</h2>
-      <p>Each Claude Code and Codex agent starts with a few house rules from Flotilla: stay in its own checkout, keep one pull request going at a time, open pull requests as drafts, and lead its replies with the outcome. That's what keeps a fleet of agents tidy. You can add your own instructions in Settings › Agents; see <a href="/flotilla/docs/fewer-interruptions/#prompt">Fewer interruptions</a>.</p>
+      <h2 id="guidance">What sessions are told</h2>
+      <p>Each Claude Code and Codex session starts with a few house rules from Flotilla: stay in its own checkout, keep one pull request going at a time, open pull requests as drafts, and lead its replies with the outcome. That's what keeps a fleet of sessions tidy. You can add your own instructions in Settings › Sessions; see <a href="/flotilla/docs/fewer-interruptions/#prompt">Fewer interruptions</a>.</p>
       <nav id="pager" class="pager" aria-label="Previous and next guide"></nav>
     </main>
   </div>

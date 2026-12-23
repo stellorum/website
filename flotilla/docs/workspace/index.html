@@ -4,10 +4,10 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Arranging your workspace · Flotilla Docs</title>
-  <meta name="description" content="Split, zoom and arrange panes in Flotilla, use each agent's tabs, and work with several windows." />
+  <meta name="description" content="Split, zoom and arrange panes in Flotilla, use each session's tabs, and work with several windows." />
   <meta property="og:site_name" content="Stellorum" />
   <meta property="og:title" content="Arranging your workspace · Flotilla Docs" />
-  <meta property="og:description" content="Split, zoom and arrange panes in Flotilla, use each agent's tabs, and work with several windows." />
+  <meta property="og:description" content="Split, zoom and arrange panes in Flotilla, use each session's tabs, and work with several windows." />
   <meta property="og:type" content="article" />
   <meta property="og:url" content="https://getflotilla.dev/docs/workspace/" />
   <meta property="og:image" content="https://getflotilla.dev/og.png" />
@@ -34,44 +34,44 @@
     <main>
       <p class="crumbs"><a href="/flotilla/docs/">Docs</a> / Everyday work</p>
       <h1>Arranging your workspace</h1>
-      <p class="lede">Lay agents out side by side, zoom in on the one that matters, and keep each agent's tools one key away.</p>
+      <p class="lede">Lay sessions out side by side, zoom in on the one that matters, and keep each session's tools one key away.</p>
 
       <h2 id="grid">The grid</h2>
-      <p>Agents show up in panes, tiled across the window. You'll mostly use four keys:</p>
+      <p>Sessions show up in panes, tiled across the window. You'll mostly use four keys:</p>
       <table>
         <tbody>
           <tr><td><kbd>⌥D</kbd> <kbd>⌥R</kbd></td><td>Split the pane down or to the right. Add <kbd>⇧</kbd> to split up or to the left.</td></tr>
           <tr><td><kbd>⌥↩</kbd></td><td>Zoom the pane to fill the window, and press again to put it back. Double-clicking a pane's header does the same.</td></tr>
           <tr><td><kbd>⌥S</kbd></td><td>Smart Organize: lay every open pane out evenly in one go.</td></tr>
-          <tr><td><kbd>⌥W</kbd></td><td>Close the pane. An agent that's working keeps running and you can open it again from the sidebar; an idle one stops. <kbd>⌥⇧W</kbd> stops it either way.</td></tr>
+          <tr><td><kbd>⌥W</kbd></td><td>Close the pane. A session that's working keeps running and you can open it again from the sidebar; an idle one stops. <kbd>⌥⇧W</kbd> stops it either way.</td></tr>
         </tbody>
       </table>
       <p>A new pane starts out empty, with a list of what to put in it. Press <kbd>↩</kbd> to start a new session there, or <kbd>↓</kbd> to walk through the sessions that aren't on screen and <kbd>↩</kbd> to open one. <b>Fork a session…</b> at the foot of the list (one <kbd>↑</kbd> from the top) lets you pick any session to fork, and <kbd>esc</kbd> takes you back. Whatever you choose opens in that pane, so <kbd>⌥D</kbd> then <kbd>↩</kbd> is a new session right below the one you were in.</p>
       <p>To move between panes, use <kbd>⌘⌥</kbd> with the arrow keys, or <kbd>⌥H</kbd> <kbd>⌥J</kbd> <kbd>⌥K</kbd> <kbd>⌥L</kbd> if you think in Vim.</p>
-      <p>Prefer the mouse? Drag an agent from the sidebar onto the edge of a pane to split there, or onto its middle to replace it. Drag a pane's header to move it.</p>
+      <p>Prefer the mouse? Drag a session from the sidebar onto the edge of a pane to split there, or onto its middle to replace it. Drag a pane's header to move it.</p>
 
-      <h2 id="tabs">Each agent's tabs</h2>
-      <p>Every pane has a row of tabs in its header, all working in that agent's checkout:</p>
+      <h2 id="tabs">Each session's tabs</h2>
+      <p>Every pane has a row of tabs in its header, all working in that session's checkout:</p>
       <ul>
-        <li><strong>The agent</strong> <kbd>⌃1</kbd>: its terminal.</li>
-        <li><strong>Editor</strong> <kbd>⌃2</kbd>: browse and edit the agent's files.</li>
-        <li><strong>Changes</strong> <kbd>⌃3</kbd>: what the agent changed, as a diff.</li>
+        <li><strong>The session</strong> <kbd>⌃1</kbd>: its terminal.</li>
+        <li><strong>Editor</strong> <kbd>⌃2</kbd>: browse and edit the session's files.</li>
+        <li><strong>Changes</strong> <kbd>⌃3</kbd>: what the session changed, as a diff.</li>
         <li><strong>Pull Requests</strong> <kbd>⌃4</kbd>: its pull requests, checks and reviews.</li>
         <li><strong>Terminal</strong> <kbd>⌃5</kbd>: a shell of your own in the checkout, to run the app or poke around.</li>
       </ul>
-      <p><kbd>⌃⇥</kbd> cycles through them and <kbd>⌃K</kbd> takes you back to the agent. Want to watch the agent and its changes at the same time? Add <kbd>⇧</kbd>, as in <kbd>⌃⇧3</kbd>, to open a tab beside the agent instead of over it. <kbd>⌃⇧W</kbd> closes that split.</p>
+      <p><kbd>⌃⇥</kbd> cycles through them and <kbd>⌃K</kbd> takes you back to the session. Want to watch the session and its changes at the same time? Add <kbd>⇧</kbd>, as in <kbd>⌃⇧3</kbd>, to open a tab beside the session instead of over it. <kbd>⌃⇧W</kbd> closes that split.</p>
 
       <h2 id="commands">Your own tabs and buttons</h2>
-      <p>Put the things you do all the time one click away in agents' panes: run the tests, open lazygit, or tell the agent to push. In Settings › Commands, choose whether a command is for every agent or one project's, add it, give it a name and an icon, and pick its kind:</p>
+      <p>Put the things you do all the time one click away in sessions' panes: run the tests, open lazygit, or tell the session to push. In Settings › Commands, choose whether a command is for every session or one project's, add it, give it a name and an icon, and pick its kind:</p>
       <ul>
-        <li><strong>Tab</strong>: a tab after the agent's other tabs that runs a command in its checkout, like your tests. When the command ends, it waits for a key so you can read the result. Right-click the tab to open it beside the agent.</li>
+        <li><strong>Tab</strong>: a tab after the session's other tabs that runs a command in its checkout, like your tests. When the command ends, it waits for a key so you can read the result. Right-click the tab to open it beside the session.</li>
         <li><strong>Popup</strong>: a button that runs a command in a window over the grid, for tools you work in like lazygit. It closes when the command ends; if the command failed, it waits for a key so you can read why. <kbd>⌘W</kbd> or a click outside closes it early.</li>
         <li><strong>In the background</strong>: a button that runs a command with no window. The button lights up while it runs. If the command fails, a popover on the button shows the end of its output, with Run Again; when it finishes, the bottom of the sidebar says so.</li>
-        <li><strong>Message to the agent</strong>: a button that sends the agent a message, as if you had typed it, like "Commit what's done and push it" or a slash command.</li>
+        <li><strong>Message to the session</strong>: a button that sends the session a message, as if you had typed it, like "Commit what's done and push it" or a slash command.</li>
       </ul>
-      <p>Buttons sit in the pane's header, just before its tabs. Commands run with the same environment as the agent. A project's commands come after the ones every agent has; you can also reach them from Edit Project.</p>
+      <p>Buttons sit in the pane's header, just before its tabs. Commands run with the same environment as the session. A project's commands come after the ones every session has; you can also reach them from Edit Project.</p>
       <p>To share commands with everyone on a repo, add them to its <a href="/flotilla/docs/repo-settings/#commands">settings file</a> instead. Everyone who works on the repo gets them, and Flotilla asks before running one the first time.</p>
-      <p>Give a command a key too, and <kbd>⌃⌥</kbd> with that key runs it for the focused agent, as in <kbd>⌃⌥G</kbd> for lazygit. <kbd>⌃⌥</kbd> is all yours: none of Flotilla's own shortcuts use it. Your commands are in the Pane menu and the <kbd>⌘/</kbd> guide too, and a few ready-made ones are under Add Command.</p>
+      <p>Give a command a key too, and <kbd>⌃⌥</kbd> with that key runs it for the focused session, as in <kbd>⌃⌥G</kbd> for lazygit. <kbd>⌃⌥</kbd> is all yours: none of Flotilla's own shortcuts use it. Your commands are in the Pane menu and the <kbd>⌘/</kbd> guide too, and a few ready-made ones are under Add Command.</p>
 
       <h2 id="windows">Windows and tabs</h2>
       <p>Press <kbd>⌘T</kbd> for a new window tab with a grid of its own, handy for keeping one project per tab. Each window has its own sidebar too. <kbd>⌘S</kbd> hides the sidebar when you want the room.</p>
@@ -81,9 +81,9 @@
         <li><kbd>⌘[</kbd> and <kbd>⌘]</kbd> go back and forward through the panes, tabs and files you've visited.</li>
         <li><kbd>⌘=</kbd> and <kbd>⌘−</kbd> make the text bigger or smaller.</li>
         <li><kbd>⌘F</kbd> finds text in the terminal you're in. <kbd>⌘G</kbd> and <kbd>⇧⌘G</kbd> step through the matches.</li>
-        <li>An agent's terminal keeps its whole history: scroll, select and copy it like in any terminal, and <kbd>⌘F</kbd> searches all of it. Claude Code agents run in Claude's fullscreen view, which keeps the conversation itself and scrolls with the mouse wheel.</li>
-        <li>Click an agent's name in its pane header to see its project, branch, checkout path and how much context it has left.</li>
-        <li><kbd>⌥O</kbd> opens the agent's checkout in VS Code, and <kbd>⌥X</kbd> in Xcode.</li>
+        <li>A session's terminal keeps its whole history: scroll, select and copy it like in any terminal, and <kbd>⌘F</kbd> searches all of it. Claude Code sessions run in Claude's fullscreen view, which keeps the conversation itself and scrolls with the mouse wheel.</li>
+        <li>Click a session's name in its pane header to see its project, branch, checkout path and how much context it has left.</li>
+        <li><kbd>⌥O</kbd> opens the session's checkout in VS Code, and <kbd>⌥X</kbd> in Xcode.</li>
         <li>Forgot a shortcut? Press <kbd>⌘/</kbd>, or hold it to peek. Every shortcut is also in the menu bar.</li>
       </ul>
       <nav id="pager" class="pager" aria-label="Previous and next guide"></nav>

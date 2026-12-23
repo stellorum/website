@@ -34,7 +34,7 @@
     <main>
       <p class="crumbs"><a href="/flotilla/docs/">Docs</a> / Getting started</p>
       <h1>Install and set up</h1>
-      <p class="lede">A few minutes from download to your first agent. Flotilla checks what's missing and tells you how to fix it.</p>
+      <p class="lede">A few minutes from download to your first session. Flotilla checks what's missing and tells you how to fix it.</p>
 
       <h2 id="download">Download Flotilla</h2>
       <p>Flotilla runs on macOS 26 Tahoe or later.</p>
@@ -45,17 +45,17 @@
       </ol>
       <p>Flotilla keeps itself up to date. It checks for a new version every day, and when there is one a small banner at the bottom of the sidebar says so. Click it to see what changed and install it, or click × to put it away for now. You can also pick <b>Check for Updates…</b> from the Flotilla menu at any time.</p>
       <p>Want new features sooner? Turn on <b>Get beta updates</b> in <b>Settings &gt; General</b>. Betas come out more often and may have a few rough edges, and you still get every stable release. Turn it off to go back to stable: you stay on your beta until a newer stable version comes out. From a terminal, that's <code>flotilla settings set general.beta-updates on</code> (see <a href="/flotilla/docs/server/#settings">Change settings</a>).</p>
-      <p>On a Mac nobody sits at, turn on <b>Install updates when idle</b> in <b>Settings &gt; General</b>. Flotilla then downloads each update by itself and restarts onto it once no agent is working and nobody has used the keyboard or mouse for 10 minutes. With <a href="/flotilla/docs/many-agents/#persist">Keep agents running across restarts</a> on, your agents keep running through it; without it, Flotilla waits until none are running. See <a href="/flotilla/docs/many-agents/#background">Run Flotilla on a Mac with no one at it</a> to turn it on over SSH.</p>
+      <p>On a Mac nobody sits at, turn on <b>Install updates when idle</b> in <b>Settings &gt; General</b>. Flotilla then downloads each update by itself and restarts onto it once no session is working and nobody has used the keyboard or mouse for 10 minutes. With <a href="/flotilla/docs/many-agents/#persist">Keep sessions running across restarts</a> on, your sessions keep running through it; without it, Flotilla waits until none are running. See <a href="/flotilla/docs/many-agents/#background">Run Flotilla on a Mac with no one at it</a> to turn it on over SSH.</p>
 
       <h2 id="setup">Let Setup check your Mac</h2>
       <p>Flotilla doesn't replace your coding agent. It runs the agents you already use, so it needs a few tools on your Mac. The first time you open it, Settings opens on <b>Setup</b> and checks for them:</p>
       <table>
         <thead><tr><th>Tool</th><th>Why</th></tr></thead>
         <tbody>
-          <tr><td>git</td><td>Every agent works in its own git checkout. Required.</td></tr>
-          <tr><td>Flotilla hook and CLI</td><td>How agents tell Flotilla what they're doing. Flotilla installs this itself. Required.</td></tr>
+          <tr><td>git</td><td>Every session works in its own git checkout. Required.</td></tr>
+          <tr><td>Flotilla hook and CLI</td><td>How sessions tell Flotilla what they're doing. Flotilla installs this itself. Required.</td></tr>
           <tr><td>Claude Code, Codex or Cursor</td><td>The agents. You need at least one.</td></tr>
-          <tr><td>GitHub CLI</td><td>Shows each agent's pull requests. Optional, but you'll want it.</td></tr>
+          <tr><td>GitHub CLI</td><td>Shows each session's pull requests. Optional, but you'll want it.</td></tr>
           <tr><td>Neovim or Vim</td><td>Only if you'd rather edit in Vim than in Flotilla's editor.</td></tr>
         </tbody>
       </table>
@@ -64,16 +64,16 @@
       <p>The GitHub CLI and Neovim install with Homebrew. If you don't have Homebrew yet, Setup offers to install it first, then the tool.</p>
       <div class="tip"><p>For pull requests, sign the GitHub CLI in once: Setup offers <code>gh auth login</code> with a <b>Run</b> button. Flotilla uses your login and never sees your password.</p></div>
 
-      <h3 id="permissions">Permissions for your agents</h3>
-      <p>When an agent reads your Documents folder, takes a screenshot or clicks around another app, macOS asks Flotilla for permission, because your agents run inside it. Allow something once and every agent has it. The <b>Permissions</b> list at the bottom of Setup shows which ones Flotilla has: Full Disk Access, Accessibility, Screen &amp; System Audio Recording, Input Monitoring, Automation, Camera, Microphone, App Management and Developer Tools.</p>
-      <p>These are all optional, and nothing breaks if you skip them: macOS simply asks the first time an agent needs one. The list is there so you can say yes ahead of time and not be interrupted later. Click <b>Allow…</b> to have macOS ask you now, or <b>Open System Settings</b> to go straight to the list and turn Flotilla on there. Accessibility and Input Monitoring are the exception: macOS gives those two to tmux, the program your agents run in, so turn <b>tmux</b> on in their lists instead. If you use your own tmux from Homebrew, macOS asks again after each <code>brew upgrade</code>.</p>
-      <p>macOS sometimes turns a permission back off, for example after a macOS update. When that happens to one Flotilla had, a small notice above the bottom of the sidebar names it. Click it to open Setup and allow it again, or click <b>×</b> if your agents don't need it.</p>
-      <div class="tip"><p>On a Mac you drive from Flotilla Remote, allow what your agents use before you leave: macOS's own permission dialogs can only be answered at the Mac.</p></div>
+      <h3 id="permissions">Permissions for your sessions</h3>
+      <p>When a session reads your Documents folder, takes a screenshot or clicks around another app, macOS asks Flotilla for permission, because your sessions run inside it. Allow something once and every session has it. The <b>Permissions</b> list at the bottom of Setup shows which ones Flotilla has: Full Disk Access, Accessibility, Screen &amp; System Audio Recording, Input Monitoring, Automation, Camera, Microphone, App Management and Developer Tools.</p>
+      <p>These are all optional, and nothing breaks if you skip them: macOS simply asks the first time a session needs one. The list is there so you can say yes ahead of time and not be interrupted later. Click <b>Allow…</b> to have macOS ask you now, or <b>Open System Settings</b> to go straight to the list and turn Flotilla on there. Accessibility and Input Monitoring are the exception: macOS gives those two to tmux, the program your sessions run in, so turn <b>tmux</b> on in their lists instead. If you use your own tmux from Homebrew, macOS asks again after each <code>brew upgrade</code>.</p>
+      <p>macOS sometimes turns a permission back off, for example after a macOS update. When that happens to one Flotilla had, a small notice above the bottom of the sidebar names it. Click it to open Setup and allow it again, or click <b>×</b> if your sessions don't need it.</p>
+      <div class="tip"><p>On a Mac you drive from Flotilla Remote, allow what your sessions use before you leave: macOS's own permission dialogs can only be answered at the Mac.</p></div>
 
       <h2 id="terminal">Your terminal, as you like it</h2>
-      <p>Flotilla's terminals are drawn by Ghostty and read your Ghostty config, so if you use Ghostty your font and theme already match. Agents also get everything your <code>~/.zshrc</code> sets up, like your <code>PATH</code>, so they find the same tools you do.</p>
+      <p>Flotilla's terminals are drawn by Ghostty and read your Ghostty config, so if you use Ghostty your font and theme already match. Sessions also get everything your <code>~/.zshrc</code> sets up, like your <code>PATH</code>, so they find the same tools you do.</p>
 
-      <p>That's it. Next, add a project and start your first agent.</p>
+      <p>That's it. Next, add a project and start your first session.</p>
       <nav id="pager" class="pager" aria-label="Previous and next guide"></nav>
     </main>
   </div>
