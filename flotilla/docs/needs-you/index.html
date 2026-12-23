@@ -50,7 +50,7 @@
       <ul>
         <li><strong>All sessions finish</strong> (on to start with): once no session is working or waiting on you. It names the session that finished last and what it said.</li>
         <li><strong>Each session finishes</strong> (off to start with): every time a session ends its turn, with the start of its last reply.</li>
-        <li><strong>A session needs you</strong> (on): a question, a plan to approve or a permission prompt.</li>
+        <li><strong>A session needs you</strong> (on): a question, a plan to approve, a permission prompt or an error.</li>
         <li><strong>A message arrives</strong> (on): a session running <code>flotilla notify</code>, or a contact writing to you.</li>
       </ul>
       <p>Notifications about finished work only come while Flotilla isn't the app in front. When you're already looking at Flotilla, the sidebar tells you.</p>
@@ -66,6 +66,7 @@
         <li><strong>A question:</strong> type your answer and press <kbd>↩</kbd>.</li>
         <li><strong>A plan to approve:</strong> read it, then accept it or tell the session what to change.</li>
         <li><strong>A permission prompt</strong>, like running a command or editing a file: pick an option in the prompt.</li>
+        <li><strong>An error</strong>, like a rate limit, which shows the session as failed: once it can go on, send it a message, such as "continue".</li>
       </ul>
       <p>Then the session gets back to work and its row turns green again.</p>
 
