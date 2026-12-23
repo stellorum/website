@@ -29,7 +29,7 @@
 
   <main>
     <h1>Privacy Policy</h1>
-    <p class="updated">Effective December 13, 2026</p>
+    <p class="updated">Effective December 22, 2026</p>
 
     <div class="summary"><p>In short: your code, projects and agent conversations stay on your Mac, and what Flotilla Remote shows on your phone travels end-to-end encrypted, so we can't read it. We only keep what an account needs (an email address or Apple sign-in ID, and your plan), Paddle handles payments, and the app can send crash reports and usage analytics to Sentry and TelemetryDeck that aren't linked to you and contain nothing about your work. In the EEA, the UK and Switzerland it asks first; elsewhere it's on until you turn it off. We don't sell or share your data for advertising, and you can ask us to see or delete it at any time.</p></div>
 
@@ -69,7 +69,7 @@
     <h2>Flotilla Remote and the relay</h2>
     <p>Flotilla Remote, our iPhone and iPad app, shows and steers the agents on your Mac. It has no account. The app and your Mac, and Flotilla and the people you pair with in it, exchange messages through our relay, which runs on Cloudflare. Each message is end-to-end encrypted with keys that never leave your devices, so the relay can pass it on but can't read it. It keeps a message only until the device it's for collects it or it expires, and it keeps each device's public keys and the list of devices paired with it so it can deliver them.</p>
     <p>For notifications, the relay keeps your phone's Apple push token and hands Apple each notification still encrypted; the app opens it on your phone. Dictation and voice mode recognize your speech on your iPhone or iPad, and Face ID is handled by iOS; neither reaches us.</p>
-    <p>Flotilla Remote sends crash and freeze reports to Sentry the same way the Mac app does (see above), with the same choice in its Settings. If you tap Send Log to the Developers, it sends a log of when it connected and how long requests took, with your note, never what you or your agents wrote.</p>
+    <p>Flotilla Remote sends crash and freeze reports to Sentry the same way the Mac app does (see above). With the same switch, Send Crash Reports and Usage in its Settings, it also tells TelemetryDeck each time the app is opened and the first time in a session you use one of a few features (sending a message, starting an agent, voice mode, the terminal, scheduled tasks, starring, updating a server, pairing, opening a notification and the demo), with device details such as the model, system version and app version. TelemetryDeck counts devices by an ID the app hashes before sending, which TelemetryDeck hashes again. It never gets what you or your agents write, or the names of your servers, projects or agents. If you tap Send Log to the Developers, it sends a log of when it connected and how long requests took, with your note, never what you or your agents wrote.</p>
 
     <h2>Updates</h2>
     <p>Flotilla checks for and downloads updates from GitHub, where our releases are hosted. Like any download, GitHub sees your IP address when that happens.</p>
@@ -88,7 +88,7 @@
       <li><strong>Cloudflare</strong> hosts our billing server and its database and the relay, and counts visits to this website (service provider).</li>
       <li><strong>Resend</strong> delivers sign-in emails (service provider).</li>
       <li><strong>Sentry</strong> receives crash reports and usage analytics (service provider).</li>
-      <li><strong>TelemetryDeck</strong> receives the daily usage note and Pro screen counts (service provider).</li>
+      <li><strong>TelemetryDeck</strong> receives the daily usage note and Pro screen counts, and Flotilla Remote's app opens and features used (service provider).</li>
       <li><strong>Paddle</strong> sells and bills subscriptions as Merchant of Record (independent controller).</li>
       <li><strong>Apple</strong> provides Sign in with Apple, if you use it, and delivers Flotilla Remote's notifications (independent controller).</li>
       <li><strong>GitHub</strong> hosts this website and Flotilla's downloads (independent controller).</li>
@@ -125,7 +125,7 @@
     <ul>
       <li><strong>Identifiers:</strong> email address, account ID, Apple sign-in identifier, Paddle customer ID, Flotilla install ID and IP address (Sentry doesn't store the IP address).</li>
       <li><strong>Commercial information:</strong> your plan and subscription history.</li>
-      <li><strong>Internet or other electronic network activity:</strong> crash reports, error reports and usage metrics from Flotilla.</li>
+      <li><strong>Internet or other electronic network activity:</strong> crash reports, error reports and usage metrics from Flotilla and Flotilla Remote.</li>
     </ul>
     <p>We disclose these only to the providers listed above, for business purposes. We don't sell or share personal information, haven't in the past 12 months, don't knowingly sell or share data of anyone under 16, and don't collect sensitive personal information. You have the right to know, delete and correct your personal information and to not be discriminated against for using these rights. You can use them yourself by email, or through an authorized agent with your signed permission; we'll verify the request against your account email. We don't share personal information with third parties for their direct marketing.</p>
 
