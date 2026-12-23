@@ -44,15 +44,15 @@
           <tr><td class="glyph" style="color:#5fd57a">▶</td><td>Working</td><td>Busy. The line shows what it's running right now, or how long it's been at it.</td></tr>
           <tr><td class="glyph" style="color:#ff6b6b">▲</td><td>Blocked</td><td>Needs your permission to run something. "needs: approval"</td></tr>
           <tr><td class="glyph" style="color:#ff6b6b">✋</td><td>Waiting</td><td>Asked you a question, or wants you to approve its plan.</td></tr>
-          <tr><td class="glyph" style="color:#ffcf40">✓</td><td>Done</td><td>Finished its turn. Time to look at what it did.</td></tr>
+          <tr><td class="glyph" style="color:#ff6b6b">✕</td><td>Failed</td><td>Claude Code stopped on an error, such as a rate limit. The line says which. Send it a message to try again.</td></tr>
+          <tr><td class="glyph" style="color:#ffcf40">✓</td><td>Done</td><td>Finished a turn you haven't looked at yet. Open the session, here or in Flotilla Remote, and it turns idle.</td></tr>
           <tr><td class="glyph" style="color:#5c9dff">◷</td><td>In review</td><td>Its pull request is open. The line shows checks and reviews, like "#42 · 2 pending" or "#42 approved".</td></tr>
           <tr><td class="glyph" style="color:#bd85fa">●</td><td>Merged</td><td>Its pull request is merged. You can clean it up.</td></tr>
-          <tr><td class="glyph" style="color:#8f9abb">☾</td><td>Asleep</td><td>Put to sleep to save memory. It wakes up right where it left off.</td></tr>
-          <tr><td class="glyph" style="color:#8f9abb">◌</td><td>Stopped</td><td>Not running. Its conversation is saved, and opening it picks up again.</td></tr>
+          <tr><td class="glyph" style="color:#8f9abb">☾</td><td>Asleep</td><td>Nothing is running it: put to sleep to save memory, or its process ended. It keeps the color of its state, and opening it or sending it a message picks up right where it left off.</td></tr>
         </tbody>
       </table>
-      <p>Red means it's your turn. If nothing in the sidebar is red, every session is either working or done.</p>
-      <p>Prefer other colors? Pick your own for Working, Needs you (blocked and waiting), Done and Merged under Settings &gt; Notifications &gt; Status Colors. They show in the sidebar, for sessions on servers you control too, in each pane's header, and for this Mac's sessions in Flotilla Remote, and Reset puts a color back. Pick one of the twelve presets, or the rainbow circle for any color. Each preset comes in a dark and a light version, so it reads well in Flotilla Remote's light mode too; a color of your own looks the same in both.</p>
+      <p>Red means it's your turn. If nothing in the sidebar is red, every session is working, done or idle. Once a session is idle, its line tells the story of its branch: its pull request's checks and reviews, merged, or changes not pushed yet.</p>
+      <p>Prefer other colors? Pick your own for Working, Needs you (blocked, waiting and failed), Done and Merged under Settings &gt; Notifications &gt; Status Colors. They show in the sidebar, for sessions on servers you control too, in each pane's header, and for this Mac's sessions in Flotilla Remote, and Reset puts a color back. Pick one of the twelve presets, or the rainbow circle for any color. Each preset comes in a dark and a light version, so it reads well in Flotilla Remote's light mode too; a color of your own looks the same in both.</p>
       <p>A session can also write its own line, for work Flotilla can't see by itself, like a build or deploy it left running after its turn: "deploying to staging". That line stays until the session's next turn starts, unless it needs you, in which case you'll see what it needs instead.</p>
       <div class="tip"><p>A yellow "ctx" figure on a row means the session is running low on context. A good moment to wrap up its task or start a fresh one.</p></div>
 
@@ -60,9 +60,10 @@
       <p>At the top of the Projects tab, under the commander, a grid shows every session as a small square: yours, and with <a href="/flotilla/docs/remote/">Remote</a>, those on each server you control, one row per server with its icon at the start. Click the icon to see how that server is doing and to get to its settings. A square's fill, shape and symbol say what the session is doing, so you can read it without telling colors apart:</p>
       <ul>
         <li><strong>Solid with ▶</strong>: working.</li>
-        <li><strong>Solid with ! and a ring</strong>: needs you.</li>
-        <li><strong>Outlined with ✓</strong>: done, or its pull request merged.</li>
-        <li><strong>Gray with a dot</strong>: idle. <strong>Dashed</strong>: stopped or asleep.</li>
+        <li><strong>Solid with ! and a ring</strong>: needs you. <strong>Solid with ✕ and a ring</strong>: failed, and needs you too.</li>
+        <li><strong>Outlined with ✓</strong>: done, a turn you haven't looked at yet.</li>
+        <li><strong>Gray with a dot</strong>: idle.</li>
+        <li><strong>A dashed outline</strong>: asleep, whatever its state.</li>
       </ul>
       <p>A line under the squares gives each project's color. Rest the pointer on a square to see what that session is doing, and click it to open the session, as you would its row. Above the grid, a line counts who needs you, who's working and who's done; click it to fold the grid away, and again to bring it back. The sessions that need you are listed under the grid, the one waiting longest first, and stay there while it's folded.</p>
       <p>When a server is asleep, off or out of reach, its row fades to gray: the squares show how its sessions were when it was last seen. Those sessions leave the count, which says how many servers are offline instead, until the server is back.</p>
