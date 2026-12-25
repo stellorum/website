@@ -48,6 +48,7 @@
 
       <h2 id="start">A session doesn't start, or starts without its first message</h2>
       <p>Flotilla checks that each session it starts with a message takes that message. If Claude Code stops on a question first, like whether to resume a long conversation from a summary, the session shows as needing you: answer it in the session's terminal and Claude Code takes the message on its own. If Claude Code quits as it starts, the sidebar says so at the bottom. Start the session again from the sidebar to see what Claude Code says in its terminal, and if it keeps happening, <a href="#help">send feedback</a>.</p>
+      <p>A new session shows in the list right away and makes its checkout in the background. If that fails, for example because GitHub can't be reached, the session stays in the list marked <b>couldn't start</b>, and keeps your first message. On the Mac, click it to try again. In Flotilla Remote, open it and tap <b>Try Again</b>, or <b>Delete Session</b> if you no longer need it.</p>
 
       <h2 id="macos-prompt">A macOS dialog asks for permission and the session waits</h2>
       <p>Dialogs like "Flotilla would like to access files in your Documents folder" come from macOS, not from the session, so you can't answer them from Flotilla Remote or the session's pane. Answer it at the Mac, then allow the rest ahead of time in <a href="/flotilla/docs/install/#permissions">Settings › Setup › Permissions</a>. Full Disk Access alone stops every file and folder prompt.</p>
