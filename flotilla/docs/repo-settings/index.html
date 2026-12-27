@@ -34,7 +34,7 @@
     <main>
       <p class="crumbs"><a href="/flotilla/docs/">Docs</a> / Going further</p>
       <h1>Repo settings</h1>
-      <p class="lede">Tell Flotilla how to get each new worktree of a repo ready: what to run, what to copy in, what the editor leaves out, and the tabs and buttons its agents get.</p>
+      <p class="lede">Tell Flotilla how to get each new worktree of a repo ready: what to run, what to copy in, what the editor leaves out, and the tabs and buttons its sessions get.</p>
 
       <nav class="toc">
             <h2>On this page</h2>
@@ -57,7 +57,7 @@
           </ul>
           <p>Both files apply; neither replaces the other. Commands from both run, the shared file's first. Lists from both are combined.</p>
           <p>Each file is read from the worktree at hand when it has one, else from the repo's main checkout. So a branch that changes <code>settings.json</code> uses its own version in its worktree, and a <code>settings.local.json</code> in the main checkout covers every worktree.</p>
-          <p>To start one, open Edit Project in Flotilla, unfold Ready worktrees, sleeping agents, environment, repo settings, and click Create Settings File. Flotilla writes a starter <code>settings.json</code> in each of the project's repos that has none and opens it in the editor.</p>
+          <p>To start one, open Edit Project in Flotilla, unfold Ready worktrees, sleeping sessions, environment, repo settings, and click Create Settings File. Flotilla writes a starter <code>settings.json</code> in each of the project's repos that has none and opens it in the editor.</p>
 
           <h2 id="example">An example</h2>
       <pre><code>{
@@ -78,9 +78,9 @@
           <h2 id="keys">Keys</h2>
 
           <h3 id="worktree-setup"><code>worktree.setup</code></h3>
-          <p>A command to run in each new worktree before an agent works in it: installing dependencies, generating a project, preparing a database.</p>
+          <p>A command to run in each new worktree before a session works in it: installing dependencies, generating a project, preparing a database.</p>
       <pre><code>"setup": "bundle install &amp;&amp; bin/rails db:prepare"</code></pre>
-          <p>If the shared file's setup fails, or you choose not to run it, the local file's setup does not run either. A failure shows in Flotilla's status line, and the agent starts anyway.</p>
+          <p>If the shared file's setup fails, or you choose not to run it, the local file's setup does not run either. A failure shows in Flotilla's status line, and the session starts anyway.</p>
 
           <h3 id="worktree-copy"><code>worktree.copy</code></h3>
           <p>Files and folders to copy from the repo's main checkout into each new worktree. Use it for what git does not track but the code needs, such as secrets and local config.</p>
@@ -104,7 +104,7 @@
           </ul>
 
           <h3 id="commands"><code>commands</code></h3>
-          <p>Tabs and buttons for the pane of every agent working on the repo, so everyone on the team gets them. Each one either runs a command in the agent's checkout or sends the agent a message. They come after the ones you set in Flotilla, in Settings › Commands, for every agent and for the project.</p>
+          <p>Tabs and buttons for the pane of every session working on the repo, so everyone on the team gets them. Each one either runs a command in the session's checkout or sends the session a message. They come after the ones you set in Flotilla, in Settings › Commands, for every session and for the project.</p>
       <pre><code>"commands": [
         { "name": "Tests", "icon": "checkmark.diamond", "key": "t", "run": "npm test" },
         { "name": "Lazygit", "kind": "popup", "run": "lazygit" },
@@ -113,23 +113,23 @@
       ]</code></pre>
           <ul>
             <li><code>name</code>: what its tab or button is called.</li>
-            <li><code>run</code>: a command to run in the agent's checkout, in <code>zsh</code> with the agent's environment. <code>kind</code> says where it shows: <code>tab</code>, the default, for a tab after the agent's other tabs; <code>popup</code> for a button that opens it over the window; <code>background</code> for a button that runs it with no window.</li>
-            <li><code>message</code>: instead of <code>run</code>, text to send the agent as if you had typed it, such as a request or a slash command.</li>
+            <li><code>run</code>: a command to run in the session's checkout, in <code>zsh</code> with the session's environment. <code>kind</code> says where it shows: <code>tab</code>, the default, for a tab after the session's other tabs; <code>popup</code> for a button that opens it over the window; <code>background</code> for a button that runs it with no window.</li>
+            <li><code>message</code>: instead of <code>run</code>, text to send the session as if you had typed it, such as a request or a slash command.</li>
             <li><code>icon</code>: an SF Symbol's name, like <code>hammer</code>. You can look them up in Apple's SF Symbols app, or pick one in Settings › Commands to find its name.</li>
             <li><code>key</code>: one key that runs it with <kbd>⌃⌥</kbd> held. If two commands share a key, the first one wins, and the ones set in Flotilla come first.</li>
           </ul>
-          <p>Commands come from the agent's first repo, as its worktree has them. See <a href="/flotilla/docs/workspace/#commands">Your own tabs and buttons</a> for what each kind does.</p>
+          <p>Commands come from the session's first repo, as its worktree has them. See <a href="/flotilla/docs/workspace/#commands">Your own tabs and buttons</a> for what each kind does.</p>
 
           <h2 id="when">When commands run</h2>
           <table>
             <thead><tr><th>Command</th><th>Runs</th><th>In</th></tr></thead>
             <tbody>
-              <tr><td><code>setup</code></td><td>When Flotilla checks out a worktree: for a new agent, for a ready worktree Flotilla keeps waiting in the pool, or when it recreates a missing one. It runs after the copy and before an agent starts in the worktree. An agent on the repo's main checkout gets no new worktree, so no setup.</td><td>The new worktree</td></tr>
-              <tr><td><code>cleanup</code></td><td>When a worktree is deleted from disk (a ready worktree trimmed from the pool, or an agent's own worktree removed), and when an agent's session is deleted, even if its worktree is kept for the next agent. It runs in the background, so nothing waits on it.</td><td>The repo's main checkout</td></tr>
+              <tr><td><code>setup</code></td><td>When Flotilla checks out a worktree: for a new session, for a ready worktree Flotilla keeps waiting in the pool, or when it recreates a missing one. It runs after the copy and before a session starts in the worktree. A session on the repo's main checkout gets no new worktree, so no setup.</td><td>The new worktree</td></tr>
+              <tr><td><code>cleanup</code></td><td>When a worktree is deleted from disk (a ready worktree trimmed from the pool, or a session's own worktree removed), and when a session is deleted, even if its worktree is kept for the next session. It runs in the background, so nothing waits on it.</td><td>The repo's main checkout</td></tr>
             </tbody>
           </table>
-          <p>Because ready worktrees are set up ahead of time, a slow setup does not hold up a new agent when Flotilla keeps worktrees ready for the project.</p>
-          <p>Commands run in <code>bash</code>, with the same environment as your agents: what your shell's startup files set, such as <code>PATH</code> from <code>~/.zshrc</code>. A command can span several lines.</p>
+          <p>Because ready worktrees are set up ahead of time, a slow setup does not hold up a new session when Flotilla keeps worktrees ready for the project.</p>
+          <p>Commands run in <code>bash</code>, with the same environment as your sessions: what your shell's startup files set, such as <code>PATH</code> from <code>~/.zshrc</code>. A command can span several lines.</p>
 
           <h2 id="variables">Variables</h2>
           <p>Setup and cleanup commands get these environment variables:</p>
@@ -140,7 +140,7 @@
               <tr><td><code>FLOTILLA_PROJECT</code></td><td>The name of the Flotilla project the repo belongs to.</td></tr>
               <tr><td><code>FLOTILLA_REPO</code></td><td>The path of the repo's main checkout.</td></tr>
               <tr><td><code>FLOTILLA_WORKTREE</code></td><td>The path of the worktree. For <code>checkout-removed</code> it is already gone.</td></tr>
-              <tr><td><code>FLOTILLA_CHECKOUT</code></td><td>A short, stable name for the worktree, like <code>myapp-3</code>, or the repo's name for its main checkout. Worktrees are reused by later agents, so key anything shared, such as a simulator, port or build folder, by this name.</td></tr>
+              <tr><td><code>FLOTILLA_CHECKOUT</code></td><td>A short, stable name for the worktree, like <code>myapp-3</code>, or the repo's name for its main checkout. Worktrees are reused by later sessions, so key anything shared, such as a simulator, port or build folder, by this name.</td></tr>
               <tr><td><code>FLOTILLA_SESSION</code></td><td>The deleted session's id. Set for <code>session-deleted</code> only.</td></tr>
             </tbody>
           </table>

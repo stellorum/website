@@ -4,10 +4,10 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Reviewing pull requests · Flotilla Docs</title>
-  <meta name="description" content="Review a teammate's pull request in Flotilla, with the whole repo at hand and an agent to review it, explain it and answer your questions." />
+  <meta name="description" content="Review a teammate's pull request in Flotilla, with the whole repo at hand and a session to review it, explain it and answer your questions." />
   <meta property="og:site_name" content="Stellorum" />
   <meta property="og:title" content="Reviewing pull requests · Flotilla Docs" />
-  <meta property="og:description" content="Review a teammate's pull request in Flotilla, with the whole repo at hand and an agent to review it, explain it and answer your questions." />
+  <meta property="og:description" content="Review a teammate's pull request in Flotilla, with the whole repo at hand and a session to review it, explain it and answer your questions." />
   <meta property="og:type" content="article" />
   <meta property="og:url" content="https://getflotilla.dev/docs/reviewing-prs/" />
   <meta property="og:image" content="https://getflotilla.dev/og.png" />
@@ -34,7 +34,7 @@
     <main>
       <p class="crumbs"><a href="/flotilla/docs/">Docs</a> / Everyday work</p>
       <h1>Reviewing pull requests</h1>
-      <p class="lede">Review a teammate's pull request with the whole repo at hand, and an agent beside you that reviews it, explains the tricky parts and answers your questions.</p>
+      <p class="lede">Review a teammate's pull request with the whole repo at hand, and a session beside you that reviews it, explains the tricky parts and answers your questions.</p>
 
       <h2 id="start">Open a review</h2>
       <p>A review opens the pull request in a pane of its own, focused on its diff. Open one from:</p>
@@ -44,7 +44,7 @@
         <li><b>File › Review Pull Request…</b> (<kbd>⇧⌘R</kbd>): paste its link.</li>
       </ul>
       <p><b>Conversation</b> at the top opens the whole pull request: its discussion, checks and merge button.</p>
-      <p>When one of your projects has the repo, the first time you ask for the AI review, ask a question, ⌘-click a name or show more of a file, Flotilla checks the pull request out in a review session of that project and starts its agent in the background. <b>Agent</b> at the top shows it beside the review. On a repo that isn't in any of your projects you can still leave comments and submit your review; the AI review, questions and ⌘-click need the repo in a project.</p>
+      <p>When one of your projects has the repo, the first time you ask for the AI review, ask a question, ⌘-click a name or show more of a file, Flotilla checks the pull request out in a review session of that project and starts its session in the background. <b>Session</b> at the top shows it beside the review. On a repo that isn't in any of your projects you can still leave comments and submit your review; the AI review, questions and ⌘-click need the repo in a project.</p>
 
       <h2 id="read">Read the diff</h2>
       <p>The diff shows only what changed, and the rest of the repo is a click away:</p>
@@ -63,25 +63,25 @@
       <p>Comments are drafts: nothing reaches GitHub until you click <b>Submit Review…</b> under the diff and choose <b>Comment</b>, <b>Approve</b> or <b>Request Changes</b>. They all go out together as one review.</p>
 
       <h2 id="ai">Review with AI <span class="badge">PRO</span></h2>
-      <p>Click <b>Review with AI</b> above the diff. The agent reads the pull request, and the code around it, and leaves short notes on the lines they're about:</p>
+      <p>Click <b>Review with AI</b> above the diff. The session reads the pull request, and the code around it, and leaves short notes on the lines they're about:</p>
       <ul>
         <li><strong>Findings:</strong> bugs, risks and better approaches.</li>
-        <li><strong>Context:</strong> why something was done the way it was, especially where it looks odd. Each says where that comes from: the pull request, the code's history, or the agent's own reading.</li>
+        <li><strong>Context:</strong> why something was done the way it was, especially where it looks odd. Each says where that comes from: the pull request, the code's history, or the session's own reading.</li>
         <li><strong>A reading guide:</strong> what the pull request does, the order to read the files in, and which files and changes are mechanical. Those start folded. Click a file it names to jump to it.</li>
         <li><strong>A recommendation:</strong> approve or request changes, and why.</li>
       </ul>
       <p>None of it is posted. Click <b>Adopt</b> on a note to copy it into a draft comment of yours, or <b>Select…</b> to adopt several at once. <b>Findings</b> and <b>Context</b> above the diff show or hide each kind.</p>
 
-      <h2 id="ask">Ask the agent <span class="badge">PRO</span></h2>
-      <p>Wondering why something is there? Write your question where you'd write a comment and click <b>Ask Agent</b> (<kbd>⌥⌘↩</kbd>). The answer appears right under it, and <b>Reply</b> asks a follow-up. For a question about the whole pull request, use the field above the diff.</p>
-      <p>When the agent can't tell, <b>Ask the Author</b> turns your question into a draft comment for whoever wrote the pull request.</p>
+      <h2 id="ask">Ask the session <span class="badge">PRO</span></h2>
+      <p>Wondering why something is there? Write your question where you'd write a comment and click <b>Ask Session</b> (<kbd>⌥⌘↩</kbd>). The answer appears right under it, and <b>Reply</b> asks a follow-up. For a question about the whole pull request, use the field above the diff.</p>
+      <p>When the session can't tell, <b>Ask the Author</b> turns your question into a draft comment for whoever wrote the pull request.</p>
 
       <h2 id="updates">When the pull request changes</h2>
-      <p>New commits show a banner above the diff. <b>Update Checkout</b> moves your review to them: notes and drafts follow their lines, and any whose lines changed fold into <b>outdated</b> under their file. Then <b>Review the New Commits</b> has the agent look at just what's new.</p>
+      <p>New commits show a banner above the diff. <b>Update Checkout</b> moves your review to them: notes and drafts follow their lines, and any whose lines changed fold into <b>outdated</b> under their file. Then <b>Review the New Commits</b> has the session look at just what's new.</p>
 
       <h2 id="settings">Make it yours</h2>
-      <p>Settings › AI Review sets how many findings the agent writes, how strict its recommendation is, whether it explains the code, how it words things, and instructions of your own, for every review or one project. Settings › GitHub chooses which review requests show: how long one may go without activity, requests to your teams, drafts, bots, and specific authors or repos, each matched exactly, by part of the name or by a regex.</p>
-      <p>The agent works out of sight, not as a session in the sidebar; <b>Show Agent</b> brings it up beside the review. It stops a few minutes after you close the review, once it's done, and when you quit. Your drafts and the agent's notes stay with the pull request for two weeks after you last touched them. To throw them away sooner, choose <b>End Review…</b> on its row in Review Requests.</p>
+      <p>Settings › AI Review sets how many findings the session writes, how strict its recommendation is, whether it explains the code, how it words things, and instructions of your own, for every review or one project. Settings › GitHub chooses which review requests show: how long one may go without activity, requests to your teams, drafts, bots, and specific authors or repos, each matched exactly, by part of the name or by a regex.</p>
+      <p>The session works out of sight, not as a session in the sidebar; <b>Show Session</b> brings it up beside the review. It stops a few minutes after you close the review, once it's done, and when you quit. Your drafts and the session's notes stay with the pull request for two weeks after you last touched them. To throw them away sooner, choose <b>End Review…</b> on its row in Review Requests.</p>
       <nav id="pager" class="pager" aria-label="Previous and next guide"></nav>
     </main>
   </div>
